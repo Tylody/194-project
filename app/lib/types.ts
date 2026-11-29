@@ -24,5 +24,6 @@ export interface CostItem {
 
 export interface CostGroup {
   title: string;
+  cadence?: "one-time" | "annual";
   items: CostItem[];
 }

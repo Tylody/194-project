@@ -4,19 +4,20 @@ import { getDistricts } from "./districts";
 const totalOf = (groups: CostGroup[]) =>
   groups.reduce((s, g) => s + g.items.reduce((t, i) => t + i.amount, 0), 0);
 
-const group = (title: string, items: Record<string, number>): CostGroup => ({
+const group = (title: string, cadence: CostGroup["cadence"], items: Record<string, number>): CostGroup => ({
   title,
+  cadence,
   items: Object.entries(items).map(([label, amount]) => ({ label, amount })),
 });
 
 const dataCenterCosts = (scale: number): CostGroup[] => [
-  group("Construction", {
+  group("Construction", "one-time", {
     "Land & site": 60e6 * scale,
     "Building shell": 180e6 * scale,
     "Servers & GPUs": 520e6 * scale,
     "Power & cooling infrastructure": 240e6 * scale,
   }),
-  group("Annual upkeep", {
+  group("Annual upkeep", "annual", {
     Electricity: 48e6 * scale,
     Water: 9e6 * scale,
     Cooling: 14e6 * scale,
