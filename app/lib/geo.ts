@@ -13,18 +13,15 @@ export function distanceKm(a: FundingPoint, b: FundingPoint): number {
 }
 
 /**
- * Nearest point on the "other side" of the contrast: data centers pair with
- * the nearest school district or library; districts/libraries pair with the
- * nearest data center.
+ * Find the closest school district to a data center, or vice versa.
  */
 export function nearestCounterpart(
   point: FundingPoint,
   all: FundingPoint[],
 ): { point: FundingPoint; km: number } | null {
-  const isDC = point.category === "datacenter";
   let best: { point: FundingPoint; km: number } | null = null;
   for (const p of all) {
-    if ((p.category === "datacenter") === isDC) continue;
+    if (p.category === point.category) continue;
     const km = distanceKm(point, p);
     if (!best || km < best.km) best = { point: p, km };
   }

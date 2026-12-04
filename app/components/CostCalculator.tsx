@@ -14,26 +14,27 @@ function wholeNumber(value: string, minimum: number) {
 
 export default function CostCalculator({
   construction,
-  annualUpkeep,
+  annualUtilities,
 }: {
-  construction: number;
-  annualUpkeep: number;
+  construction?: number;
+  annualUtilities: number;
 }) {
   const id = useId();
   const defaults = {
-    construction: String(Math.round(construction)),
-    upkeep: String(Math.round(annualUpkeep)),
+    construction: construction === undefined ? "" : String(Math.round(construction)),
+    utilities: String(Math.round(annualUtilities)),
     years: "1",
   };
   const [inputs, setInputs] = useState(defaults);
   const fields = [
-    { key: "construction", label: "Construction (USD)", minimum: 0 },
-    { key: "upkeep", label: "Annual upkeep (USD)", minimum: 0 },
+    { key: "construction", label: "Construction (USD, optional)", minimum: 0 },
+    { key: "utilities", label: "Annual utilities (USD)", minimum: 0 },
     { key: "years", label: "Years of operation", minimum: 1 },
   ] as const;
 
-  const constructionCost = wholeNumber(inputs.construction, 0);
-  const yearlyCost = wholeNumber(inputs.upkeep, 0);
+  const hasConstruction = inputs.construction !== "";
+  const constructionCost = hasConstruction ? wholeNumber(inputs.construction, 0) : 0;
+  const yearlyCost = wholeNumber(inputs.utilities, 0);
   const years = wholeNumber(inputs.years, 1);
   const operatingCost = yearlyCost === null || years === null ? null : yearlyCost * years;
   const total = constructionCost === null || operatingCost === null ? null : constructionCost + operatingCost;
@@ -42,8 +43,8 @@ export default function CostCalculator({
     <section aria-labelledby={`${id}-heading`} className="mt-6 border-t border-[var(--cds-border-subtle-01)] pt-4">
       <h3 id={`${id}-heading`} className="type-heading-02">Data center cost calculator</h3>
       <p className="type-body-01 mt-1 text-[var(--cds-text-secondary)]">
-        Adjust the mock costs to estimate construction plus upkeep over your chosen operating period.
-        Annual upkeep stays constant over the period.
+        The annual estimate covers electricity and water and stays constant over the selected period.
+        Enter a construction cost to include it in the total.
       </p>
       <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
         {fields.map(({ key, label, minimum }) => (
@@ -53,7 +54,7 @@ export default function CostCalculator({
             labelText={label}
             inputMode="numeric"
             value={inputs[key]}
-            invalid={wholeNumber(inputs[key], minimum) === null}
+            invalid={key === "construction" ? constructionCost === null : wholeNumber(inputs[key], minimum) === null}
             invalidText={minimum === 0 ? "Enter a whole dollar amount of zero or more." : "Enter at least one whole year."}
             onChange={(event) => setInputs({ ...inputs, [key]: event.target.value.trim() })}
           />
@@ -63,13 +64,15 @@ export default function CostCalculator({
         {total !== null && operatingCost !== null && Number.isSafeInteger(total) ? (
           <dl className="type-body-01 flex flex-col gap-2">
             <div className="flex flex-wrap justify-between gap-x-4">
-              <dt>Upkeep over the selected period</dt>
+              <dt>Utility costs over the selected period</dt>
               <dd className="type-mono">{dollars.format(operatingCost)}</dd>
             </div>
-            <div className="type-heading-compact-01 flex flex-wrap justify-between gap-x-4">
-              <dt>Estimated total cost</dt>
-              <dd className="type-mono">{dollars.format(total)}</dd>
-            </div>
+            {hasConstruction && (
+              <div className="type-heading-compact-01 flex flex-wrap justify-between gap-x-4">
+                <dt>Estimated utility and construction costs</dt>
+                <dd className="type-mono">{dollars.format(total)}</dd>
+              </div>
+            )}
           </dl>
         ) : (
           <p className="type-body-01">

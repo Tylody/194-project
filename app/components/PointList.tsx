@@ -70,7 +70,8 @@ export default function PointList({
               label={
                 <span className="flex items-center gap-2">
                   <Swatch color={color} shape={shape} />
-                  {label} ({items.length.toLocaleString()}){items.length > 1 && " · highest funding first"}
+                  {label} ({items.length.toLocaleString()})
+                  {items.length > 1 && (cat === "datacenter" ? " · highest estimated utility cost first" : " · highest funding first")}
                 </span>
               }
             >

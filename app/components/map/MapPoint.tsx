@@ -5,7 +5,7 @@ import type { FundingPoint } from "../../lib/types";
 /** Radius (screen px) of the invisible click/hover target around each dot. */
 const HIT_RADIUS = 8;
 /** Districts are dense (900+), so they draw smaller than the sparse categories. */
-const BASE_RADIUS = { district: 3.5, library: 5, datacenter: 5 } as const;
+const BASE_RADIUS = { district: 3.5, datacenter: 5 } as const;
 
 interface Props {
   point: FundingPoint;

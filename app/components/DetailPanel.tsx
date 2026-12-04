@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { Button, Tag } from "@carbon/react";
 import { ArrowLeft } from "@carbon/icons-react";
+import { CATEGORIES } from "../lib/categories";
 import type { FundingPoint } from "../lib/types";
 import PointList from "./PointList";
 import DetailCard from "./DetailCard";
@@ -58,7 +59,7 @@ export default function DetailPanel({ point, paired, points, onSelect, hoveredId
             </Button>
             {paired && (
               <Tag type="gray" size="md">
-                Nearest {point.category === "datacenter" ? "school/library" : "data center"}:{" "}
+                Nearest {paired.point.category === "datacenter" ? "data center" : CATEGORIES[paired.point.category].label.toLowerCase()}:{" "}
                 {Math.round(paired.km * 0.621371)} mi away
               </Tag>
             )}

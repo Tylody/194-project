@@ -32,8 +32,8 @@ export default async function Home() {
         <header className={styles.intro}>
           <h1>California Funding Map</h1>
           <p>
-            Explore what it costs to build and run a data center alongside
-            funding for nearby public school districts and libraries.
+            Compare estimated electricity and water costs for California data
+            centers with budgeted revenue for nearby public school districts.
           </p>
           <div className={styles.action}>
             <Link href="/map" className="cds--btn cds--btn--primary">
@@ -48,7 +48,7 @@ export default async function Home() {
             <path d={outline} fill="#2b3848" stroke="#61809c" />
             <path d={districtMarkers.join("")} fill="var(--cat-district)" opacity={0.8} />
             {otherMarkers.map(({ id, shape, color, x, y }) => (
-              <path key={id} d={shapePath(shape, x, y, 5)} fill={color} stroke="#161d27" strokeWidth={1.5} />
+              <path key={id} d={shapePath(shape, x, y, 2.75)} fill={color} stroke="#161d27" strokeWidth={0.75} />
             ))}
           </svg>
           <figcaption className={styles.caption}><Legend /></figcaption>
@@ -66,9 +66,9 @@ export default async function Home() {
         <div>
           <h2>Where the figures come from</h2>
           <p>
-            District figures are budgeted revenue for 2025–26. Library funding
-            and data center costs are illustrative. The calculator lets you
-            adjust construction costs and annual upkeep.
+            District figures come from 2025–26 adopted budgets. Data center
+            estimates use modeled usage and published electricity and water
+            prices. Announced sites are labeled in the map details.
           </p>
         </div>
       </section>

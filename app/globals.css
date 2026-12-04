@@ -29,11 +29,9 @@ body {
 :root,
 .cds--white {
   --cat-district: #0072c3;   /* cyan 60 */
-  --cat-library: #005d5d;    /* teal 70 */
   --cat-datacenter: #9f1853; /* magenta 70 */
 }
 .cds--g100 {
   --cat-district: #33b1ff;   /* cyan 40 */
-  --cat-library: #08bdba;    /* teal 40 */
   --cat-datacenter: #ff7eb6; /* magenta 40 */
 }
