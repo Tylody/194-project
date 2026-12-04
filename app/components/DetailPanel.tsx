@@ -65,18 +65,18 @@ export default function DetailPanel({ point, paired, nearbyIndex, nearbyCount, o
                 <div aria-live="polite">
                   <Tag type="gray" size="md">
                     {nearbyCount > 1
-                      ? `School ${nearbyIndex + 1} of ${nearbyCount}`
-                      : `Nearest ${point.category === "datacenter" ? "school" : "data center"}`}
+                      ? `School District ${nearbyIndex + 1} of ${nearbyCount}`
+                      : `Nearest ${point.category === "datacenter" ? "school district" : "data center"}`}
                     : {Math.round(paired.km * 0.621371)} mi away
                     {nearbyCount > 1 && <span className="cds--visually-hidden">, {paired.point.name}</span>}
                   </Tag>
                 </div>
                 {nearbyCount > 1 && (
                   <div className="flex">
-                    <IconButton kind="ghost" size="sm" label="Previous school" align="bottom" onClick={() => onStep(-1)}>
+                    <IconButton kind="ghost" size="sm" label="Previous school district" align="bottom" onClick={() => onStep(-1)}>
                       <ChevronLeft />
                     </IconButton>
-                    <IconButton kind="ghost" size="sm" label="Next school" align="bottom-right" onClick={() => onStep(1)}>
+                    <IconButton kind="ghost" size="sm" label="Next school district" align="bottom-right" onClick={() => onStep(1)}>
                       <ChevronRight />
                     </IconButton>
                   </div>

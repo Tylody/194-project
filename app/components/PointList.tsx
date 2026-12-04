@@ -38,7 +38,9 @@ export default function PointList({
 
   return (
     <div className="flex flex-col gap-8">
-      <div className="flex flex-col gap-4">
+      {/* gap-2: a one-line hint (1.5rem) plus this gap puts the search field 2rem down,
+          level with the top of the map. */}
+      <div className="flex flex-col gap-2">
         <p className="type-body-01 text-[var(--cds-text-secondary)]">
           Select a point on the map or from the lists below to compare it with its nearest counterpart.
         </p>

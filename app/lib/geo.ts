@@ -20,7 +20,7 @@ export const NEARBY_SCHOOLS = 5;
 
 /**
  * Nearest points on the "other side" of the contrast, closest first: data centers
- * pair with their nearest school districts; districts and libraries pair with the
+ * pair with their nearest school districts; districts pair with the
  * single nearest data center. Equal distances are ordered alphabetically by name.
  */
 export function nearestCounterparts(
