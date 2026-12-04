@@ -1,0 +1,317 @@
+id,name,operator,county,market,facility_mwh,water_mgy,elec_usd_per_kwh,water_usd_per_liter,electricity_cost_usd,water_cost_usd,total_cost_usd,electricity_cost_commercial_usd,it_power_confidence,water_confidence,announced_unbuilt
+site:usa/california/san-jose/2334-lundy-place,2334 Lundy Place,Overton Moore Properties,Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,modeled,proxy,False
+site:usa/california/san-jose/150-south-first-street,150 South First St,Hines,Santa Clara,San Jose,130811,32.17,0.18853,0.00532,24662148,647852,25310000,31277836,proxy,proxy,False
+site:usa/california/san-jose/equinix-san-jose1,Equinix SV1,Equinix,Santa Clara,San Jose,173133,42.57,0.18853,0.00532,32641228,857291,33498520,41397325,proxy,proxy,False
+site:usa/california/san-jose/equinix-sv10,Equinix SV10,Equinix,Santa Clara,San Jose,110719,27.23,0.18853,0.00532,20874150,548368,21422518,26473696,proxy,proxy,False
+site:usa/california/san-jose/equinix-san-jose2,Equinix SV3,Equinix,Santa Clara,San Jose,140644,34.58,0.18853,0.00532,26515990,696386,27212376,33628976,proxy,proxy,False
+site:usa/california/san-jose/equinix-sv5,Equinix SV5,Equinix,Santa Clara,San Jose,213317,52.45,0.18853,0.00532,40217226,1056259,41273484,51005604,proxy,proxy,False
+site:usa/california/san-jose/prime-san-jose,Prime San Jose SJC06,Prime Data Centers,Santa Clara,San Jose,106872,26.28,0.18853,0.00532,20148865,529237,20678101,25553851,announced,proxy,True
+site:usa/california/san-jose/equinix-sv11,Equinix SV11,Equinix,Santa Clara,San Jose,98750,24.28,0.18853,0.00532,18617602,488960,19106562,23611824,proxy,proxy,False
+site:usa/california/san-jose/market-post-tower,CoreSite San Jose (SV1),CoreSite,Santa Clara,San Jose,104307,25.65,0.18853,0.00532,19665278,516550,20181828,24940542,modeled,proxy,False
+site:usa/california/san-jose/equinix-sv12x,Equinix SV12x,Equinix,Santa Clara,San Jose,299242,73.58,0.18853,0.00532,56416896,1481783,57898679,71550880,announced,proxy,True
+site:usa/california/san-jose/colocrossing-sj1,ColoCrossing SJ1,ColoCrossing,Santa Clara,San Jose,382602,94.08,0.18853,0.00532,72132980,1894620,74027600,91482846,modeled,proxy,False
+site:usa/california/san-jose/centralcolo,Element Critical Silicon Valley,Element Critical,Santa Clara,San Jose,79513,19.55,0.18853,0.00532,14990799,393706,15384505,19012121,modeled,proxy,False
+site:usa/california/san-jose/sv7-san-jose-evocative-data-center,Evocative SJC7,Evocative Data Centers,Santa Clara,San Jose,32062,7.88,0.18853,0.00532,6044735,158691,6203425,7666251,modeled,proxy,False
+site:usa/california/san-jose/fortune,STACK Infrastructure SVY01A,STACK INFRASTRUCTURE,Santa Clara,San Jose,100139,24.62,0.18853,0.00532,18879474,495807,19375281,23943943,proxy,proxy,False
+site:usa/california/san-jose/ecl-mv1,ECL Mountain View MV1,EdgeCloudLink (ECL),Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,modeled,proxy,False
+site:usa/california/san-jose/valley-exchange,CoreSite Santa Clara (SV2),CoreSite,Santa Clara,San Jose,115315,28.36,0.18853,0.00532,21740646,571125,22311771,27572632,proxy,proxy,False
+site:usa/california/san-jose/em1-emeryville-data-center,Evocative OAK1,Evocative Data Centers,Alameda,San Jose,32062,7.88,0.18853,0.00265,6044735,79047,6123782,7666251,modeled,proxy,False
+site:usa/california/san-jose/nvidia-san-jose-data-center,NVIDIA San Jose Data Center,NVIDIA,Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,proxy,proxy,False
+site:usa/california/san-jose/menlo-digital-md-sv1-sunnyvale,Menlo Digital MD-SV1 (Sunnyvale),Menlo Digital,Santa Clara,San Jose,523673,128.77,0.18853,0.00532,98729474,2593221,101322695,125213920,announced,modeled,True
+site:usa/california/san-jose/quality-santa-clara-1,QTS Santa Clara I & II,QTS Data Centers,Santa Clara,San Jose,359945,88.51,0.18853,0.00532,67861395,1782449,69643844,86065396,modeled,proxy,False
+site:usa/california/san-jose/data-pipe-san-jose,Rackspace San Jose,Rackspace Hosting,Santa Clara,San Jose,130811,32.17,0.18853,0.00532,24662148,647852,25310000,31277836,proxy,proxy,False
+site:usa/california/san-jose/stack-infrastructure-svy01b,STACK Infrastructure SVY01B,STACK INFRASTRUCTURE,Santa Clara,San Jose,438175,107.75,0.18853,0.00532,82610307,2169912,84780219,104770743,announced,modeled,True
+site:usa/california/san-jose/cogent-data-center-san-jose,Cogent Data Center - San Jose,"Cogent Communications, Inc.",Santa Clara,San Jose,30352,7.46,0.18853,0.00532,5722344,150232,5872576,7257378,proxy,proxy,False
+site:usa/california/san-jose/lightedge-san-jose,LightEdge - San Jose,LightEdge,Santa Clara,San Jose,110719,27.23,0.18853,0.00532,20874150,548368,21422518,26473696,proxy,proxy,False
+site:usa/california/san-jose/stack-infrastructure-svy06,STACK Infrastructure SVY01C,STACK INFRASTRUCTURE,Santa Clara,San Jose,229989,56.55,0.18853,0.00532,43360442,1138826,44499268,54991997,modeled,proxy,False
+site:usa/california/san-jose/amazon-aws-sfo-arroyo,Amazon AWS SFO - 8050 Camino Arroyo,Amazon AWS,Santa Clara,San Jose,322433,79.29,0.18853,0.00532,60789158,1596773,62385931,77096012,modeled,proxy,False
+site:usa/california/san-jose/stack-infrastructure-svy05,STACK Infrastructure SVY01D,STACK INFRASTRUCTURE,Santa Clara,San Jose,229989,56.55,0.18853,0.00532,43360442,1138826,44499268,54991997,modeled,proxy,False
+site:usa/california/san-jose/equinix-sv18,Equinix SV18,Equinix,Santa Clara,San Jose,202629,49.83,0.18853,0.00532,38202188,1003496,39205684,48450028,proxy,proxy,False
+site:usa/california/san-jose/svcolo-sunnyvale,SVCOLO Sunnyvale,"Silicon Valley Colocation, Inc.",Santa Clara,San Jose,27787,6.83,0.18853,0.00532,5238758,137545,5376303,6644068,proxy,proxy,False
+site:usa/california/san-jose/arena-investors-ai-rd,Arena Investors AI R&D,"Arena Investors, LP",Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,modeled,proxy,False
+site:usa/california/san-jose/avaio-pittsburg,AVAIO Pittsburg,AVAIO Digital,Contra Costa,San Jose,983222,241.78,0.18853,0.00221,185369478,2022673,187392152,235095338,announced,proxy,True
+site:usa/california/san-jose/terra-data-center,Terra Data Center,Terra Ventures,Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,modeled,proxy,False
+site:usa/california/san-jose/microsoft-alviso-milpitas-building-1,Microsoft Alviso-Milpitas - Building 1,Microsoft,Santa Clara,San Jose,466817,114.79,0.18853,0.00532,88010260,2311686,90321946,111619248,modeled,proxy,False
+site:usa/california/san-jose/microsoft-alviso-milpitas-building-2,Microsoft Alviso-Milpitas - Building 2,Microsoft,Santa Clara,San Jose,466817,114.79,0.18853,0.00532,88010260,2311686,90321946,111619248,modeled,proxy,False
+site:usa/california/san-jose/earthlink-san-jose,Synoptek - San Jose Data Center,Synoptek,Santa Clara,San Jose,173133,42.57,0.18853,0.00532,32641228,857291,33498520,41397325,proxy,proxy,False
+site:usa/california/san-jose/microsoft-sjc06,Microsoft SJC06,Microsoft,Santa Clara,San Jose,466817,114.79,0.18853,0.00532,88010260,2311686,90321946,111619248,modeled,proxy,False
+site:usa/california/san-jose/equinix-sv19,Equinix SV19,Equinix,Santa Clara,San Jose,202629,49.83,0.18853,0.00532,38202188,1003496,39205684,48450028,proxy,proxy,False
+site:usa/california/san-jose/microsoft-sjc04,Microsoft SJC04,Microsoft,Santa Clara,San Jose,466817,114.79,0.18853,0.00532,88010260,2311686,90321946,111619248,modeled,proxy,False
+site:usa/california/san-jose/plug-and-play-tech-center,Plug and Play Tech Center,Plug and Play Tech Center,Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,modeled,proxy,False
+site:usa/california/san-jose/prologis-san-jose-dc3,Prologis San Jose DC3,Prologis,Santa Clara,San Jose,2137440,525.6,0.18853,0.00532,402977291,10584738,413562029,511077029,announced,modeled,True
+site:usa/california/san-jose/prologis-san-jose-dc2,Prologis San Jose DC2,Prologis,Santa Clara,San Jose,2137440,525.6,0.18853,0.00532,402977291,10584738,413562029,511077029,announced,modeled,True
+site:usa/california/san-jose/prologis-san-jose-dc4,Prologis San Jose DC4,Prologis,Santa Clara,San Jose,2137440,525.6,0.18853,0.00532,402977291,10584738,413562029,511077029,announced,modeled,True
+site:usa/california/san-jose/prologis-san-jose-dc1,Prologis San Jose DC1,Prologis,Santa Clara,San Jose,2137440,525.6,0.18853,0.00532,402977291,10584738,413562029,511077029,announced,modeled,True
+site:usa/california/san-jose/china-mobile-san-jose,China Mobile San Jose,China Mobile International,Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,modeled,proxy,False
+site:usa/california/san-jose/gotnet-salinas,Got.Net Salinas,Got.Net,Monterey,San Jose,160842,39.55,0.18853,0.00471,30323973,705148,31029122,38458460,modeled,proxy,False
+site:usa/california/san-jose/350-west-trimble-road-dc2,Goodman Innovation Centre San Jose (DC2),Goodman,Santa Clara,San Jose,264615,65.07,0.18853,0.00532,49888575,1310405,51198980,63271319,proxy,proxy,False
+site:usa/california/san-jose/level3-san-jose1,Lumen San Jose 1,Lumen,Santa Clara,San Jose,53329,13.11,0.18853,0.00532,10054259,264014,10318274,12751341,modeled,proxy,False
+site:usa/california/san-jose/350-west-trimble-road-dc1,Goodman Innovation Centre San Jose (DC1),Goodman,Santa Clara,San Jose,264615,65.07,0.18853,0.00532,49888575,1310405,51198980,63271319,proxy,proxy,False
+site:usa/california/san-jose/navisite-san-jose,NaviSite San Jose,"NaviSite, Inc.",Santa Clara,San Jose,160842,39.55,0.18853,0.00532,30323973,796473,31120447,38458460,modeled,proxy,False
+site:usa/california/san-jose/level3-san-jose,Lumen San Jose,Lumen,Santa Clara,San Jose,25970,6.39,0.18853,0.00532,4896194,128684,5024878,6209611,proxy,proxy,False
+site:usa/california/santa-clara/1100-space-park-drive,1100 Space Park Dr (SJC10),Digital Realty,Santa Clara,Santa Clara,96185,23.65,0.18853,0.00532,18134016,476273,18610289,22998514,announced,modeled,True
+site:usa/california/santa-clara/3105-alfred-rd,3105 Alfred Rd (SJC30),Digital Realty,Santa Clara,Santa Clara,62200,15.29,0.18853,0.00532,11726733,307916,12034649,14872460,proxy,proxy,False
+site:usa/california/santa-clara/1550-space-park,1500 Space Park Dr (SJC14),Digital Realty,Santa Clara,Santa Clara,33130,8.15,0.18853,0.00532,6246088,164128,6410216,7921617,proxy,proxy,False
+site:usa/california/santa-clara/3115-alfred-rd,3205 Alfred St (SJC35),Digital Realty,Santa Clara,Santa Clara,62200,15.29,0.18853,0.00532,11726733,307916,12034649,14872460,proxy,proxy,False
+site:usa/california/santa-clara/1201-comstock-street,1201 Comstock St (SJC15),Digital Realty,Santa Clara,Santa Clara,31527,7.75,0.18853,0.00532,5943870,156073,6099942,7538329,proxy,proxy,False
+site:usa/california/santa-clara/telx-scl2,2820 Northwestern Pkwy (SJC34),Digital Realty,Santa Clara,Santa Clara,165758,40.76,0.18853,0.00532,31250800,820841,32071641,39633911,proxy,proxy,False
+site:usa/california/santa-clara/1525-comstock-street,1525 Comstock St (SJC16),Digital Realty,Santa Clara,Santa Clara,37512,9.22,0.18853,0.00532,7072238,185676,7257914,8969385,proxy,proxy,False
+site:usa/california/santa-clara/2220-de-la-cruz-boulevard,2220 De La Cruz Blvd (SC1),Digital Realty,Santa Clara,Santa Clara,391152,96.18,0.18853,0.00532,73744935,1936910,75681845,93527211,announced,modeled,True
+site:usa/california/santa-clara/2805-lafayette,2805 Lafayette St (SJC31),Digital Realty,Santa Clara,Santa Clara,187988,46.23,0.18853,0.00532,35441881,930998,36372879,44949261,proxy,proxy,False
+site:usa/california/santa-clara/cologix-sv1,Cologix SV1,Cologix,Santa Clara,Santa Clara,213744,52.56,0.18853,0.00532,40297729,1058474,41356203,51107703,announced,modeled,True
+site:usa/california/santa-clara/1725-comstock-street,1725 Comstock St (SJC29),Digital Realty,Santa Clara,Santa Clara,51299,12.61,0.18853,0.00532,9671538,253945,9925483,12265954,proxy,proxy,False
+site:usa/california/santa-clara/3011-lafayette-street,3011 Lafayette St (SJC11),Digital Realty,Santa Clara,Santa Clara,56428,13.88,0.18853,0.00532,10638522,279521,10918043,13492334,proxy,proxy,False
+site:usa/california/santa-clara/641-walsh,641 Walsh Ave (SJC37),Digital Realty,Santa Clara,Santa Clara,197072,48.46,0.18853,0.00532,37154512,975906,38130419,47121310,proxy,proxy,False
+site:usa/california/santa-clara/2825-2845-lafayette-street-sjc36,2825-2845 Lafayette Street (SJC36),Digital Realty,Santa Clara,Santa Clara,187988,46.23,0.18853,0.00532,35441881,930998,36372879,44949261,proxy,proxy,False
+site:usa/california/santa-clara/2045-2055-lafayette-street,2045 & 2055 LaFayette St (SJC17),Digital Realty,Santa Clara,Santa Clara,213744,52.56,0.18853,0.00532,40297729,1058474,41356203,51107703,proxy,proxy,False
+site:usa/california/santa-clara/2401-walsh-street,2401 Walsh St (SJC18),Digital Core REIT,Santa Clara,Santa Clara,73635,18.11,0.18853,0.00532,13882604,364706,14247310,17606650,modeled,proxy,False
+site:usa/california/santa-clara/2403-walsh-street,2403 Walsh St (SJC19),Digital Core REIT,Santa Clara,Santa Clara,73635,18.11,0.18853,0.00532,13882604,364706,14247310,17606650,modeled,proxy,False
+site:usa/california/santa-clara/internap-santa-clara,Evocative SJC11,Evocative Data Centers,Santa Clara,Santa Clara,32062,7.88,0.18853,0.00532,6044735,158691,6203425,7666251,modeled,proxy,False
+site:usa/california/santa-clara/ntt-silicon-valley-sv1,GDC - Silicon Valley SV1 Data Center,"NTT DATA, Inc.",Santa Clara,Santa Clara,49695,12.22,0.18853,0.00532,9369132,246091,9615223,11882426,proxy,proxy,False
+site:usa/california/santa-clara/equinix-santa-clara,Equinix SV2,Equinix,Santa Clara,Santa Clara,103986,25.57,0.18853,0.00532,19604759,514939,20119698,24863788,proxy,proxy,False
+site:usa/california/santa-clara/prime-santa-clara-1,Prime Santa Clara SJC02,Prime Data Centers,Santa Clara,Santa Clara,96185,23.65,0.18853,0.00532,18134016,476273,18610289,22998514,announced,modeled,True
+site:usa/california/santa-clara/prime-santa-clara-2,Prime Santa Clara SJC04,Prime Data Centers,Santa Clara,Santa Clara,96185,23.65,0.18853,0.00532,18134016,476273,18610289,22998514,announced,modeled,True
+site:usa/california/santa-clara/svcolo-santa-clara,EdgeConneX Santa Clara - EDCSVC02,EdgeConneX,Santa Clara,Santa Clara,74062,18.21,0.18853,0.00532,13963107,366720,14329827,17708748,proxy,proxy,False
+site:usa/california/santa-clara/equinix-sunnyvale,Equinix SV4,Equinix,Santa Clara,Santa Clara,156888,38.58,0.18853,0.00532,29578515,776939,30355454,37513031,proxy,proxy,False
+site:usa/california/santa-clara/equinix-sv15,Equinix SV15,Equinix,Santa Clara,Santa Clara,49054,12.06,0.18853,0.00532,9248282,242869,9491151,11729159,proxy,proxy,False
+site:usa/california/santa-clara/equinix-sv16,Equinix SV16,Equinix,Santa Clara,Santa Clara,33772,8.3,0.18853,0.00532,6367126,167149,6534274,8075124,proxy,proxy,False
+site:usa/california/santa-clara/prime-santa-clara-3,Prime Santa Clara SJC03,Prime Data Centers,Santa Clara,Santa Clara,96185,23.65,0.18853,0.00532,18134016,476273,18610289,22998514,announced,proxy,True
+site:usa/california/santa-clara/databank-sfo1,DataBank SFO1 - Silicon Valley,DataBank,Santa Clara,Santa Clara,79940,19.66,0.18853,0.00532,15071302,395921,15467223,19114220,modeled,proxy,False
+site:usa/california/santa-clara/coresite-silicon-valley-sv9,CoreSite Silicon Valley (SV9),CoreSite,Santa Clara,Santa Clara,256493,63.07,0.18853,0.00532,48357313,1270128,49627441,61329291,proxy,proxy,False
+site:usa/california/santa-clara/stack-infrastructure-svy02a,STACK Infrastructure SVY02A,STACK INFRASTRUCTURE,Santa Clara,Santa Clara,229989,56.55,0.18853,0.00532,43360442,1138826,44499268,54991997,modeled,proxy,False
+site:usa/california/santa-clara/wave-hosting,Evocative SJC3,Evocative Data Centers,Santa Clara,Santa Clara,32062,7.88,0.18853,0.00532,6044735,158691,6203425,7666251,proxy,proxy,False
+site:usa/california/santa-clara/coresite-sv3,CoreSite Santa Clara (SV3),CoreSite,Santa Clara,Santa Clara,74169,18.24,0.18853,0.00532,13983280,367324,14350605,17734333,proxy,proxy,False
+site:usa/california/santa-clara/edgecore-silicon-valley-sv01,EdgeCore Silicon Valley SV01,EdgeCore,Santa Clara,Santa Clara,850594,209.16,0.18853,0.00532,160364766,4212146,164576912,203383044,modeled,proxy,False
+site:usa/california/santa-clara/cyxtera-sfo2a,Csquare - Silicon Valley SFO2-A,Csquare,Santa Clara,Santa Clara,74490,18.32,0.18853,0.00532,14043799,368935,14412735,17811086,modeled,proxy,False
+site:usa/california/santa-clara/cyxtera-sfo1a,Csquare - Silicon Valley SFO1-A,Csquare,Santa Clara,Santa Clara,118200,29.07,0.18853,0.00532,22284563,585423,22869986,28262456,proxy,proxy,False
+site:usa/california/santa-clara/vantage-ca3-santa-clara-iii,Vantage CA3 - Santa Clara III,Vantage Data Centers,Santa Clara,Santa Clara,683981,168.19,0.18853,0.00532,128952771,3387076,132339847,163544697,announced,modeled,True
+site:usa/california/santa-clara/centersquare-silicon-valley-sfo4-a,Csquare - Silicon Valley SFO4-A,Csquare,Santa Clara,Santa Clara,33130,8.15,0.18853,0.00532,6246088,164128,6410216,7921617,proxy,proxy,False
+site:usa/california/santa-clara/centersquare-silicon-valley-sfo4-b,Csquare - Silicon Valley SFO4-B,Csquare,Santa Clara,Santa Clara,41359,10.17,0.18853,0.00532,7797523,204807,8002331,9889230,proxy,proxy,False
+site:usa/california/santa-clara/colovore,Colovore SJC01,Colovore,Santa Clara,Santa Clara,30993,7.62,0.18853,0.00532,5843193,153455,5996648,7410646,proxy,proxy,False
+site:usa/california/santa-clara/coresite-santa-clara-sv7,CoreSite Santa Clara (SV7),CoreSite,Santa Clara,Santa Clara,78230,19.24,0.18853,0.00532,14748912,387463,15136374,18705347,proxy,proxy,False
+site:usa/california/santa-clara/coresite-santa-clara-sv8,CoreSite Santa Clara (SV8),CoreSite,Santa Clara,Santa Clara,53329,13.11,0.18853,0.00532,10054259,264014,10318274,12751341,proxy,proxy,False
+site:usa/california/santa-clara/cyxtera-sfo1b,Csquare - Silicon Valley SFO1-B,Csquare,Santa Clara,Santa Clara,107620,26.46,0.18853,0.00532,20289887,532862,20822749,25732704,proxy,proxy,False
+site:usa/california/santa-clara/equinix-sv14,Equinix SV14,Equinix,Santa Clara,Santa Clara,25970,6.39,0.18853,0.00532,4896194,128684,5024878,6209611,proxy,proxy,False
+site:usa/california/santa-clara/datacate-santa-clara,Datacate Santa Clara,Datacate Inc.,Santa Clara,Santa Clara,73635,18.11,0.18853,0.00532,13882604,364706,14247310,17606650,modeled,proxy,False
+site:usa/california/santa-clara/cyrusone-scv1,CyrusOne SCV1 - Santa Clara,CyrusOne Data Centers,Santa Clara,Santa Clara,177942,43.76,0.18853,0.00532,33547882,881256,34429138,42547191,modeled,proxy,False
+site:usa/california/santa-clara/cyxtera-sfo2b,Csquare - Silicon Valley SFO2-B,Csquare,Santa Clara,Santa Clara,74490,18.32,0.18853,0.00532,14043799,368935,14412735,17811086,modeled,proxy,False
+site:usa/california/santa-clara/edgecore-silicon-valley-sv02,EdgeCore Silicon Valley SV02,EdgeCore,Santa Clara,Santa Clara,850594,209.16,0.18853,0.00532,160364766,4212146,164576912,203383044,modeled,proxy,False
+site:usa/california/santa-clara/intel-santa-clara-d2p3,Intel Santa Clara (D2P3),Intel Corporation,Santa Clara,Santa Clara,48092,11.83,0.18853,0.00532,9066914,238237,9305151,11499138,proxy,proxy,False
+site:usa/california/santa-clara/evocative-sjc14,Evocative SJC14,Evocative Data Centers,Santa Clara,Santa Clara,54505,13.4,0.18853,0.00532,10275974,269854,10545828,13032531,proxy,proxy,False
+site:usa/california/santa-clara/colovore-sjc02,Colovore SJC02,Colovore,Santa Clara,Santa Clara,30993,7.62,0.18853,0.00532,5843193,153455,5996648,7410646,proxy,proxy,False
+site:usa/california/santa-clara/connect-santa-clara,Connect Santa Clara,Connect Data Centers by Oppidan,Santa Clara,Santa Clara,534360,131.4,0.18853,0.00532,100744323,2646185,103390507,127769257,announced,modeled,True
+site:usa/california/santa-clara/coresite-sv4,CoreSite Santa Clara (SV4),CoreSite,Santa Clara,Santa Clara,66581,16.37,0.18853,0.00532,12552694,329665,12882360,15919988,proxy,proxy,False
+site:usa/california/santa-clara/sc1,OpenColo - SC1,OpenColo,Santa Clara,Santa Clara,84001,20.66,0.18853,0.00532,15836934,416059,16252993,20085233,proxy,proxy,False
+site:usa/california/santa-clara/lightedge-santa-clara,CoreSite Santa Clara,CoreSite,Santa Clara,Santa Clara,74169,18.24,0.18853,0.00532,13983280,367324,14350605,17734333,modeled,proxy,False
+site:usa/california/santa-clara/cloudhq-sjc1,CloudHQ SJC1,CloudHQ,Santa Clara,Santa Clara,387197,95.21,0.18853,0.00532,72999288,1917376,74916664,92581543,modeled,proxy,False
+site:usa/california/santa-clara/china-telecom-santa-clara,China Telecom Santa Clara,China Telecom Americas,Santa Clara,Santa Clara,73635,18.11,0.18853,0.00532,13882604,364706,14247310,17606650,modeled,proxy,False
+site:usa/california/santa-clara/coresite-santa-clara-sv5,CoreSite Santa Clara (SV5),CoreSite,Santa Clara,Santa Clara,65192,16.03,0.18853,0.00532,12290822,322818,12613641,15587869,proxy,proxy,False
+site:usa/california/santa-clara/stratcap-santa-clara,StratCap Santa Clara,StratCap Data Centers,Santa Clara,Santa Clara,42642,10.49,0.18853,0.00532,8039411,211252,8250662,10196004,proxy,proxy,False
+site:usa/california/santa-clara/amazon-aws-sfo-2305-mission-a,Amazon AWS SFO - 2305 Mission A,Amazon AWS,Santa Clara,Santa Clara,322433,79.29,0.18853,0.00532,60789158,1596773,62385931,77096012,modeled,proxy,False
+site:usa/california/santa-clara/amazon-aws-sfo-2305-mission-b,Amazon AWS SFO - 2305 Mission B,Amazon AWS,Santa Clara,Santa Clara,322433,79.29,0.18853,0.00532,60789158,1596773,62385931,77096012,modeled,proxy,False
+site:usa/california/santa-clara/edgeconnex-santa-clara-edcsvc01,EdgeConneX Santa Clara - EDCSVC01,EdgeConneX,Santa Clara,Santa Clara,74062,18.21,0.18853,0.00532,13963107,366720,14329827,17708748,proxy,proxy,False
+site:usa/california/santa-clara/ns3i,CoreSite Santa Clara (SV6),CoreSite,Santa Clara,Santa Clara,78337,19.26,0.18853,0.00532,14769085,387865,15156950,18730931,proxy,proxy,False
+site:usa/california/santa-clara/vantage-ca2-building-2,Vantage CA2 - Building 2,Vantage Data Centers,Santa Clara,Santa Clara,801540,197.1,0.18853,0.00532,151116484,3969277,155085761,191653886,announced,modeled,True
+site:usa/california/santa-clara/vantage-ca2-building-3,Vantage CA2 - Building 3,Vantage Data Centers,Santa Clara,Santa Clara,801540,197.1,0.18853,0.00532,151116484,3969277,155085761,191653886,announced,modeled,True
+site:usa/california/santa-clara/vantage-ca2-building-1,Vantage CA2 - Building 1,Vantage Data Centers,Santa Clara,Santa Clara,801540,197.1,0.18853,0.00532,151116484,3969277,155085761,191653886,announced,modeled,True
+site:usa/california/santa-clara/vantage-ca1-building-6,Vantage CA1 - Building 6,Vantage Data Centers,Santa Clara,Santa Clara,822914,202.36,0.18853,0.00532,155146182,4075205,159221386,196764560,announced,modeled,True
+site:usa/california/santa-clara/softlayer-sjc011,IBM SJC01,IBM,Santa Clara,Santa Clara,62200,15.29,0.18853,0.00532,11726733,307916,12034649,14872460,proxy,proxy,False
+site:usa/california/santa-clara/level3-santa-clara1,Lumen Santa Clara 1,Lumen,Santa Clara,Santa Clara,32596,8.02,0.18853,0.00532,6145411,161510,6306921,7793934,proxy,proxy,False
+site:usa/california/santa-clara/vantage-ca1-building-2,Vantage CA1 - Building 2,Vantage Data Centers,Santa Clara,Santa Clara,822914,202.36,0.18853,0.00532,155146182,4075205,159221386,196764560,announced,modeled,True
+site:usa/california/santa-clara/vantage-ca1-building-4,Vantage CA1 - Building 4,Vantage Data Centers,Santa Clara,Santa Clara,822914,202.36,0.18853,0.00532,155146182,4075205,159221386,196764560,announced,modeled,True
+site:usa/california/santa-clara/vantage-ca1-building-5,Vantage CA1 - Building 5,Vantage Data Centers,Santa Clara,Santa Clara,822914,202.36,0.18853,0.00532,155146182,4075205,159221386,196764560,announced,modeled,True
+site:usa/california/santa-clara/vantage-ca1-building-3,Vantage CA1 - Building 3,Vantage Data Centers,Santa Clara,Santa Clara,822914,202.36,0.18853,0.00532,155146182,4075205,159221386,196764560,announced,modeled,True
+site:usa/california/santa-clara/tata-santa-clara,Tata Communications Santa Clara,Tata Communications,Santa Clara,Santa Clara,73207,18.0,0.18853,0.00532,13801912,362491,14164403,17504312,proxy,proxy,False
+site:usa/california/irvine/streaming-media-hosting,Aecero CBX,Aecero,Orange,Irvine,141912,105.12,0.18853,0.0020399999999999997,26755050,811762,27566812,33932163,proxy,proxy,False
+site:usa/california/irvine/anaheim,Anaheim,Eagle Mountain Data Inc,Orange,Irvine,35478,26.28,0.18853,0.0020399999999999997,6688762,202940,6891703,8483041,announced,proxy,True
+site:usa/california/irvine/latisys-irvine,DataBank SNA1 - Irvine,DataBank,Orange,Irvine,88458,65.52,0.18853,0.0020399999999999997,16677224,505961,17183185,21150934,modeled,proxy,False
+site:usa/california/irvine/databank-sna2,DataBank SNA2 - Irvine,DataBank,Orange,Irvine,88458,65.52,0.18853,0.0020399999999999997,16677224,505961,17183185,21150934,modeled,proxy,False
+site:usa/california/irvine/ic2net-tustin-data-center,IC2NET Tustin,"IC2NET, Inc.",Orange,Irvine,141912,105.12,0.18853,0.0020399999999999997,26755050,811762,27566812,33932163,proxy,proxy,False
+site:usa/california/irvine/grupo-sms,SMS Datacenter,SMS Datacenter,Orange,Irvine,141912,105.12,0.18853,0.0020399999999999997,26755050,811762,27566812,33932163,proxy,proxy,False
+site:usa/california/irvine/cyxtera-lax3,Csquare - Los Angeles LAX3-A,Csquare,Orange,Irvine,136236,100.92,0.18853,0.0020399999999999997,25684938,779328,26464267,32574992,modeled,proxy,False
+site:usa/california/irvine/cogent-anaheim,Cogent Data Center - Anaheim,"Cogent Communications, Inc.",Orange,Irvine,1537,1.14,0.18853,0.0020399999999999997,289775,8803,298578,367508,proxy,proxy,False
+site:usa/california/irvine/millennium-systems,Millennium Systems Inc,Millennium Systems,Orange,Irvine,141912,105.12,0.18853,0.0020399999999999997,26755050,811762,27566812,33932163,proxy,proxy,False
+site:usa/california/irvine/alchemynet,Alchemy Irvine Data Center,"Dynascale, Inc.",Orange,Irvine,60313,44.68,0.18853,0.0020399999999999997,11370972,345030,11716001,14421265,proxy,proxy,False
+site:usa/california/irvine/cogent-data-center-anaheim-2,Cogent Data Center - Anaheim 2,"Cogent Communications, Inc.",Orange,Irvine,53217,39.42,0.18853,0.0020399999999999997,10033144,304411,10337554,12724561,announced,proxy,True
+site:usa/california/irvine/tpx-santa-ana-data-center,TPx Santa Ana Data Center,TPx Communications,Orange,Irvine,141912,105.12,0.18853,0.0020399999999999997,26755050,811762,27566812,33932163,proxy,proxy,False
+site:usa/california/irvine/level3-anaheim1,Lumen Anaheim 1,Lumen,Orange,Irvine,59012,43.71,0.18853,0.0020399999999999997,11125691,337539,11463230,14110187,modeled,proxy,False
+site:usa/california/irvine/hosting-irvine,Data Canopy - Irvine,Data Canopy,Orange,Irvine,141912,105.12,0.18853,0.0020399999999999997,26755050,811762,27566812,33932163,proxy,proxy,False
+site:usa/california/los-angeles/600-west-7th-street,600 West 7th Street (LAX10),Digital Realty,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,proxy,proxy,False
+site:usa/california/los-angeles/2260-e-el-segundo,2260 E El Segundo Blvd (LAX12),Digital Realty,Los Angeles,Los Angeles,191581,141.91,0.18853,0.0027600000000000003,36119279,1482638,37601918,45808373,proxy,proxy,False
+site:usa/california/los-angeles/la2,Hivelocity - Los Angeles 2,Hivelocity,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,proxy,proxy,False
+site:usa/california/los-angeles/rackalley-la1,Hivelocity - Los Angeles 1,Hivelocity,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/evoque-lax2,Csquare - Los Angeles LAX5-A,Csquare,Orange,Los Angeles,136236,100.92,0.18853,0.0020399999999999997,25684938,779328,26464267,32574992,modeled,proxy,False
+site:usa/california/los-angeles/t5-el-segundo,Serverfarm Los Angeles Data Center LAX1,Serverfarm,Los Angeles,Los Angeles,161780,119.84,0.18853,0.0027600000000000003,30500817,1252057,31752874,38682743,modeled,proxy,False
+site:usa/california/los-angeles/prime-los-angeles,Prime Los Angeles LAX01-01,Prime Data Centers,Los Angeles,Los Angeles,42692,31.62,0.18853,0.0027600000000000003,8048837,330357,8379195,10207959,modeled,proxy,False
+site:usa/california/los-angeles/cogent-pasadena,Cogent Data Center - Pasadena,"Cogent Communications, Inc.",Los Angeles,Los Angeles,14191,10.51,0.18853,0.0027600000000000003,2675467,109806,2785273,3393169,proxy,proxy,False
+site:usa/california/los-angeles/internap-los-angeles,Evocative LAX14,Evocative Data Centers,Los Angeles,Los Angeles,35478,26.28,0.18853,0.0027600000000000003,6688762,274567,6963329,8483041,modeled,proxy,False
+site:usa/california/los-angeles/is-west-agoura-ct,Converge Technology Solutions Agoura Hills,Converge Technology Solutions,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/colocation-america-600w-7th,Colocation America LADC3,Colocation America,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,proxy,proxy,False
+site:usa/california/los-angeles/telehouse-los-angeles,TELEHOUSE Los Angeles Center,Telehouse America,Los Angeles,Los Angeles,17029,12.61,0.18853,0.0027600000000000003,3210523,131746,3342269,4071754,proxy,proxy,False
+site:usa/california/los-angeles/cogent-la-mirada,Cogent Data Center - La Mirada,"Cogent Communications, Inc.",Los Angeles,Los Angeles,11353,8.41,0.18853,0.0027600000000000003,2140412,87865,2228277,2714583,proxy,proxy,False
+site:usa/california/los-angeles/wilshire-annex,CoreSite Los Angeles (LA2),CoreSite,Los Angeles,Los Angeles,140848,104.33,0.18853,0.0027600000000000003,26554451,1090012,27644463,33677753,proxy,proxy,False
+site:usa/california/los-angeles/databank-lax1,DataBank LAX1 - Los Angeles One Wilshire,DataBank,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/equinix-la7,Equinix LA7,Equinix,Los Angeles,Los Angeles,149481,110.73,0.18853,0.0027600000000000003,28182054,1156878,29338931,35741965,modeled,proxy,False
+site:usa/california/los-angeles/equinix-la3,Equinix LA3,Equinix,Los Angeles,Los Angeles,149481,110.73,0.18853,0.0027600000000000003,28182054,1156878,29338931,35741965,modeled,proxy,False
+site:usa/california/los-angeles/cogent-los-angeles,Cogent Data Center - Los Angeles,"Cogent Communications, Inc.",Los Angeles,Los Angeles,11944,8.85,0.18853,0.0027600000000000003,2251834,92462,2344297,2855895,proxy,proxy,False
+site:usa/california/los-angeles/downtown-data-center,Alchemy Downtown Data Center,"Dynascale, Inc.",Los Angeles,Los Angeles,31221,23.13,0.18853,0.0027600000000000003,5886179,241656,6127835,7465162,proxy,proxy,False
+site:usa/california/los-angeles/cogent-data-center-burbank,Cogent Data Center - Burbank,"Cogent Communications, Inc.",Los Angeles,Los Angeles,74859,55.45,0.18853,0.0027600000000000003,14113368,579327,14692695,17899317,proxy,proxy,False
+site:usa/california/los-angeles/xfernet-data-center,Xfernet Los Angeles,Xfernet,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/ix2-networks,Crown Castle Los Angeles LA1,CROWN CASTLE,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,modeled,proxy,False
+site:usa/california/los-angeles/colocation-america-telecom-center,Colocation America LADC4,Colocation America,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/colocation-america-quinby,Colocation America LADC5,Colocation America,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/colocation-america-aon-center,Colocation America LADC2,Colocation America,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/ix2-networks-530-w-6th,Crown Castle Los Angeles LA2,CROWN CASTLE,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,proxy,proxy,False
+site:usa/california/los-angeles/psla-data-center,Psychz Los Angeles,Psychz Networks,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,proxy,proxy,False
+site:usa/california/los-angeles/cyxtera-lax2a,Csquare - Los Angeles LAX2,Csquare,Los Angeles,Los Angeles,61259,45.38,0.18853,0.0027600000000000003,11549323,474118,12023442,14647460,proxy,proxy,False
+site:usa/california/los-angeles/unitedlayer-los-angeles,UnitedLayer Los Angeles,"UnitedLayer, Inc.",Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/1977-saturn-data-center,DigiCo Los Angeles LAX1,DigiCo Infrastructure REIT,Los Angeles,Los Angeles,662256,490.56,0.18853,0.0027600000000000003,124856898,5125242,129982140,158350096,announced,proxy,True
+site:usa/california/los-angeles/goodman-lax01,DataBank LAX2 - Vernon,DataBank,Los Angeles,Los Angeles,585387,433.62,0.18853,0.0027600000000000003,110364580,4530348,114894927,139970174,announced,proxy,True
+site:usa/california/los-angeles/one-wilshire,CoreSite One Wilshire (LA1),CoreSite,Los Angeles,Los Angeles,115422,85.5,0.18853,0.0027600000000000003,21760819,893281,22654100,27598217,modeled,proxy,False
+site:usa/california/los-angeles/colocrossing-la1,ColoCrossing LA1,ColoCrossing,Los Angeles,Los Angeles,423371,313.61,0.18853,0.0027600000000000003,79819269,3276515,83095784,101231002,modeled,proxy,False
+site:usa/california/los-angeles/switch-data-los-angeles,Equinix LA1,Equinix,Los Angeles,Los Angeles,149481,110.73,0.18853,0.0027600000000000003,28182054,1156878,29338931,35741965,modeled,proxy,False
+site:usa/california/los-angeles/quadranet-los-angeles,QuadraNet Los Angeles,QuadraNet.com,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/la2-los-angles-evocative-dc,Evocative LAX2,Evocative Data Centers,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,proxy,proxy,False
+site:usa/california/los-angeles/colocation-america-ladc1,Colocation America LADC1,Colocation America,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/downtown-colo-corporation,Subrigo - 650 South Grand,Subrigo,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/coresite-los-angeles-la3,CoreSite Los Angeles (LA3),CoreSite,Los Angeles,Los Angeles,140848,104.33,0.18853,0.0027600000000000003,26554451,1090012,27644463,33677753,proxy,proxy,False
+site:usa/california/los-angeles/inforelay-lax1,365 Data Centers - Los Angeles 1,365 Data Centers,Los Angeles,Los Angeles,95081,70.43,0.18853,0.0027600000000000003,17925876,735834,18661710,22734540,proxy,proxy,False
+site:usa/california/los-angeles/fireline-broadband-data-center,Fireline Broadband Data Center,Fireline Broadband,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/inforelay-lax3,365 Data Centers - Los Angeles 3,365 Data Centers,Los Angeles,Los Angeles,140848,104.33,0.18853,0.0027600000000000003,26554451,1090012,27644463,33677753,proxy,proxy,False
+site:usa/california/los-angeles/multacom,Edge Centres EC101 Los Angeles,Edge Centres,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/lax-datacenter,Alchemy LAX Data Center,"Dynascale, Inc.",Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/wilcon,Crown Castle Los Angeles LA3,CROWN CASTLE,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/peer-1-los-angeles,Aptum Los Angeles,Aptum,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/zcolo-707-wilshireblvd,DataBank - 707 Wilshire Blvd,DataBank,Los Angeles,Los Angeles,88458,65.52,0.18853,0.0027600000000000003,16677224,684536,17361759,21150934,modeled,proxy,False
+site:usa/california/los-angeles/ontario-datacenter,One Data Center Ontario,One Data Center America,San Bernardino,Los Angeles,56215,13.82,0.18853,0.0029,10598365,151712,10750076,13441404,modeled,proxy,False
+site:usa/california/los-angeles/hostrunway-naud,Hostrunway Los Angeles,Hostrunway,Los Angeles,Los Angeles,140848,104.33,0.18853,0.0027600000000000003,26554451,1090012,27644463,33677753,proxy,proxy,False
+site:usa/california/los-angeles/datacenter-america,One Data Center America,One Data Center America,San Bernardino,Los Angeles,56215,13.82,0.18853,0.0029,10598365,151712,10750076,13441404,modeled,proxy,False
+site:usa/california/los-angeles/coachella-valley-technology-campus,Coachella Valley Technology Campus,DMK Project Solutions Services,Riverside,Los Angeles,2365200,1752.0,0.18853,0.00261,445917494,17309628,463227122,565536056,announced,proxy,True
+site:usa/california/los-angeles/windstream-los-angeles,Windstream Los Angeles,Windstream,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/digico-los-angeles-lax2,DigiCo Los Angeles LAX2,DigiCo Infrastructure REIT,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/inforelay-lax2,365 Data Centers - Los Angeles 2,365 Data Centers,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/818-west-7th-street,818 Plaza,"Downtown Properties Holdings, LLC",Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/spectrum-networks-el-segundo,Spectrum Networks El Segundo,Spectrum,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/level-3-los-angeles,Lumen Los Angeles,Lumen,Los Angeles,Los Angeles,59012,43.71,0.18853,0.0027600000000000003,11125691,456671,11582361,14110187,modeled,proxy,False
+site:usa/california/los-angeles/quinby-building,Quinby Building,Quinby Building,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/long-beach-data-center,Long Beach Data Center,Long Beach Data Center,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/611-wilshire,611 Wilshire,Xyvest Holdings,Los Angeles,Los Angeles,35478,26.28,0.18853,0.0027600000000000003,6688762,274567,6963329,8483041,proxy,proxy,False
+site:usa/california/los-angeles/ihnetworks-datacenter,IHNetworks Datacenter (SFV1),"IHNetworks, LLC",Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,modeled,proxy,False
+site:usa/california/los-angeles/nocroom-los-angeles-colocation,NocRoom Los Angeles Colocation,NocRoom Miami Colocation VPS,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/one-wilshire3,China Telecom One Wilshire,China Telecom Americas,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/webnx-lax,WebNX Los Angeles,WebNX Internet Services,Los Angeles,Los Angeles,62205,46.08,0.18853,0.0027600000000000003,11727675,481432,12209107,14873656,proxy,proxy,False
+site:usa/california/los-angeles/downtown-colo-624,Subrigo - 624 South Grand,Subrigo,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/los-angeles/level3-los-angeles4,Lumen Los Angeles 4,Lumen,Los Angeles,Los Angeles,36188,26.81,0.18853,0.0027600000000000003,6822621,280104,7102724,8652807,proxy,proxy,False
+site:usa/california/stockton/cogent-data-center-stockton,Cogent Data Center - Stockton,"Cogent Communications, Inc.",San Joaquin,Stockton,10580,2.6,0.18853,0.0028399999999999996,1994676,27951,2022627,2529753,modeled,proxy,False
+site:usa/california/stockton/nautilus-stockton,Nautilus Stockton,Nautilus Data Technologies,San Joaquin,Stockton,128246,31.54,0.18853,0.0028399999999999996,24178562,339073,24517635,30664526,proxy,proxy,False
+site:usa/california/stockton/rowan-matterhorn,Rowan Matterhorn,Rowan Digital Infrastructure,San Joaquin,Stockton,128246,31.54,0.18853,0.0028399999999999996,24178562,339073,24517635,30664526,proxy,proxy,False
+site:usa/california/sacramento/ntt-sacramento-ca3,GDC - Sacramento CA3 Data Center,"NTT DATA, Inc.",Sacramento,Sacramento,149621,36.79,0.18853,0.00208,28208448,289672,28498120,35775440,announced,modeled,True
+site:usa/california/sacramento/ntt-sacramento-ca1,GDC - Sacramento CA1 Data Center,"NTT DATA, Inc.",Sacramento,Sacramento,134659,33.11,0.18853,0.00208,25387622,260697,25648319,32197920,announced,modeled,True
+site:usa/california/sacramento/ntt-sacramento-ca2,GDC - Sacramento CA2 Data Center,"NTT DATA, Inc.",Sacramento,Sacramento,278936,68.59,0.18853,0.00208,52588552,540054,53128606,66695571,announced,modeled,True
+site:usa/california/sacramento/prime-sacramento-dc1,Prime Sacramento SMF01-01,Prime Data Centers,Sacramento,Sacramento,38581,9.49,0.18853,0.00208,7273779,74721,7348500,9224990,modeled,proxy,False
+site:usa/california/sacramento/edcsac01,EdgeConneX Sacramento - EDCSAC01,EdgeConneX,Sacramento,Sacramento,37619,9.25,0.18853,0.00208,7092411,72831,7165242,8994969,proxy,proxy,False
+site:usa/california/sacramento/quest-roseville-sdc,Quest Roseville HABC,Quest Technology Management,Placer,Sacramento,154858,38.08,0.18853,0.0042,29195794,605424,29801217,37027644,modeled,proxy,False
+site:usa/california/sacramento/prime-sacramento-dc2,Prime Sacramento SMF01-02,Prime Data Centers,Sacramento,Sacramento,38581,9.49,0.18853,0.00208,7273779,74721,7348500,9224990,modeled,proxy,False
+site:usa/california/sacramento/mcclellan-brc,Quest McClellan BRC,Quest Technology Management,Sacramento,Sacramento,154858,38.08,0.18853,0.00208,29195794,299829,29495623,37027644,modeled,proxy,False
+site:usa/california/sacramento/sungard-sacramento,365 Data Centers - Rancho Cordova,365 Data Centers,Sacramento,Sacramento,106551,26.2,0.18853,0.00208,20088346,206290,20294635,25477098,modeled,proxy,False
+site:usa/california/sacramento/conscious-data-centers,Conscious Data Centers,Conscious Capital Data Center,Sacramento,Sacramento,154858,38.08,0.18853,0.00208,29195794,299829,29495623,37027644,modeled,proxy,False
+site:usa/california/sacramento/herakles-data,QTS Sacramento,QTS Data Centers,Sacramento,Sacramento,115636,28.43,0.18853,0.00208,21801165,223848,22025013,27649386,proxy,proxy,False
+site:usa/california/sacramento/datacate,Datacate Rancho Cordova,Datacate Inc.,Sacramento,Sacramento,154858,38.08,0.18853,0.00208,29195794,299829,29495623,37027644,modeled,proxy,False
+site:usa/california/sacramento/cogent-data-center-oroville,Cogent Data Center - Oroville,"Cogent Communications, Inc.",Butte,Sacramento,46810,11.51,0.18853,0.0028699999999999997,8825215,125046,8950261,11192602,proxy,proxy,False
+site:usa/california/sacramento/datanoccom,DataNOC Data Center,DataNOC.com,Sacramento,Sacramento,154858,38.08,0.18853,0.00208,29195794,299829,29495623,37027644,modeled,proxy,False
+site:usa/california/sacramento/tpx-sacramento-data-center,TPx Sacramento Data Center,TPx Communications,Sacramento,Sacramento,154858,38.08,0.18853,0.00208,29195794,299829,29495623,37027644,modeled,proxy,False
+site:usa/california/sacramento/consolidated-mcclellan,Fidium McClellan,Fidium,Sacramento,Sacramento,154858,38.08,0.18853,0.00208,29195794,299829,29495623,37027644,modeled,proxy,False
+site:usa/california/sacramento/consolidated-citrus-heights,Fidium Citrus Heights,Fidium,Sacramento,Sacramento,154858,38.08,0.18853,0.00208,29195794,299829,29495623,37027644,modeled,proxy,False
+site:usa/california/sacramento/istreet-solutions,iStreet Solutions,"iStreet Solutions, LLC",Yolo,Sacramento,154858,38.08,0.18853,0.00338,29195794,487222,29683016,37027644,modeled,proxy,False
+site:usa/california/sacramento/lumen-sacramento-1,Lumen Sacramento 1,Lumen,Yolo,Sacramento,53329,13.11,0.18853,0.00338,10054259,167738,10221998,12751341,modeled,proxy,False
+site:usa/california/sacramento/level3-sacramento2,Lumen Sacramento 2,Lumen,Sacramento,Sacramento,53329,13.11,0.18853,0.00208,10054259,103224,10157483,12751341,modeled,proxy,False
+site:usa/california/san-bernardino/cogent-data-center-rialto,Cogent Data Center - Rialto,"Cogent Communications, Inc.",San Bernardino,San Bernardino,40077,9.86,0.18853,0.0029,7555824,108240,7664064,9582694,announced,modeled,True
+site:usa/california/san-bernardino/level3-san-bernardino,Lumen San Bernardino,Lumen,San Bernardino,San Bernardino,53329,13.11,0.18853,0.0029,10054259,143918,10198177,12751341,modeled,proxy,False
+site:usa/california/san-diego/mdc-san-diego,MDC San Diego - SDG1,MDC Data Centers,San Diego,San Diego,11826,8.76,0.18853,0.0038,2229587,126009,2355596,2827680,official,modeled,False
+site:usa/california/san-diego/castle-access,DataBank SAN1 - San Diego World Trade,DataBank,San Diego,San Diego,11826,8.76,0.18853,0.0038,2229587,126009,2355596,2827680,official,modeled,False
+site:usa/california/san-diego/scalematrix,ScaleMatrix San Diego,ScaleMatrix,San Diego,San Diego,23652,17.52,0.18853,0.0038,4459175,252018,4711193,5655361,official,modeled,False
+site:usa/california/san-diego/i2b-networks-san-diego,I2B Networks San Diego,"I2B Networks, Inc",San Diego,San Diego,14783,10.95,0.18853,0.0038,2787079,157511,2944590,3534720,official,modeled,False
+site:usa/california/san-diego/edcsdg01,EdgeConneX San Diego - EDCSDG01,EdgeConneX,San Diego,San Diego,11826,8.76,0.18853,0.0038,2229587,126009,2355596,2827680,official,modeled,False
+site:usa/california/san-diego/cogent-san-diego2,Cogent Data Center - San Diego 2,"Cogent Communications, Inc.",San Diego,San Diego,10643,7.88,0.18853,0.0038,2006553,113350,2119904,2544817,official,modeled,False
+site:usa/california/san-diego/carinet,CARI.net Campus,CARI.net,San Diego,San Diego,11826,8.76,0.18853,0.0038,2229587,126009,2355596,2827680,official,proxy,False
+site:usa/california/san-diego/american-internet-services-ais,LightEdge - San Diego I,LightEdge,San Diego,San Diego,118615,87.86,0.18853,0.0038,22362804,1263828,23626632,28361686,proxy,proxy,False
+site:usa/california/san-diego/simplenet-colo,SimpleNet Colo,"SimpleNet, Inc.",San Diego,San Diego,2838,2.1,0.18853,0.0038,535056,30208,565263,678586,proxy,proxy,False
+site:usa/california/san-diego/cogent-data-center-san-diego-3,Cogent Data Center - San Diego 3,"Cogent Communications, Inc.",San Diego,San Diego,28146,20.85,0.18853,0.0038,5306441,299918,5606359,6729908,proxy,proxy,False
+site:usa/california/san-diego/cogent-san-diego,Cogent Data Center - San Diego 1,"Cogent Communications, Inc.",San Diego,San Diego,1183,0.88,0.18853,0.0038,223034,12658,235693,282864,official,modeled,False
+site:usa/california/san-diego/mdc-san-diego-sdg2,MDC San Diego - SDG2,MDC Data Centers,San Diego,San Diego,11826,8.76,0.18853,0.0038,2229587,126009,2355596,2827680,official,proxy,False
+site:usa/california/san-diego/american-internet-services-sdtc,LightEdge - San Diego II,LightEdge,San Diego,San Diego,101822,75.42,0.18853,0.0038,19196775,1084884,20281658,24346361,modeled,proxy,False
+site:usa/california/san-diego/level3-san-diego,Lumen San Diego 1,Lumen,San Diego,San Diego,59012,43.71,0.18853,0.0038,11125691,628749,11754440,14110187,modeled,proxy,False
+site:usa/california/san-diego/level3-san-diego2,Lumen San Diego 2,Lumen,San Diego,San Diego,59012,43.71,0.18853,0.0038,11125691,628749,11754440,14110187,modeled,proxy,False
+site:usa/california/palo-alto/sierra-morena-tower,"Sierra Morena Tower, LLC","Sierra Morena Tower, LLC",San Mateo,Palo Alto,7481,1.84,0.18853,0.004030000000000001,1410413,28070,1438483,1788760,official,modeled,False
+site:usa/california/palo-alto/switchdata-palo-alto,Equinix SV8,Equinix,San Mateo,Palo Alto,10687,2.63,0.18853,0.004030000000000001,2014849,40121,2054970,2555337,official,modeled,False
+site:usa/california/palo-alto/att-3175-spring,Csquare - Redwood RWC1,Csquare,San Mateo,Palo Alto,123117,30.27,0.18853,0.004030000000000001,23211578,461775,23673353,29438146,modeled,proxy,False
+site:usa/california/san-francisco/365-main-st,365 Main Street (SFO12),Digital Realty,San Francisco,San Francisco,10687,2.63,0.18853,0.00441,2014849,43904,2058753,2555337,official,modeled,False
+site:usa/california/san-francisco/200-paul-avenue,200 Paul Avenue (SFO10),Digital Realty,San Francisco,San Francisco,10687,2.63,0.18853,0.00441,2014849,43904,2058753,2555337,official,modeled,False
+site:usa/california/san-francisco/novva-san-francisco,Novva San Francisco,Novva,San Francisco,San Francisco,10687,2.63,0.18853,0.00441,2014849,43904,2058753,2555337,official,modeled,False
+site:usa/california/san-francisco/fastmetrics-360-spear,Fastmetrics 360 Spear Street,Fastmetrics LLC,San Francisco,San Francisco,44352,10.91,0.18853,0.00441,8361801,182128,8543929,10604877,proxy,proxy,False
+site:usa/california/san-francisco/fortress-data-centers,Fortress Data Centers,Fortress Data Centers,San Francisco,San Francisco,53436,13.14,0.18853,0.00441,10074432,219355,10293787,12776926,official,proxy,False
+site:usa/california/san-francisco/colocation-america-200-paul,Colocation America SFDC1,Colocation America,San Francisco,San Francisco,41039,10.09,0.18853,0.00441,7737193,168439,7905632,9812715,proxy,proxy,False
+site:usa/california/san-francisco/cyxtera-sfo3a,Csquare - Silicon Valley SFO3-A,Csquare,Santa Clara,San Francisco,10687,2.63,0.18853,0.00532,2014849,52964,2067813,2555337,official,modeled,False
+site:usa/california/san-francisco/unitedlayer-san-francisco,UnitedLayer San Francisco,"UnitedLayer, Inc.",San Francisco,San Francisco,51299,12.61,0.18853,0.00441,9671538,210507,9882045,12265954,proxy,proxy,False
+site:usa/california/san-francisco/fastmetrics-365-main,Fastmetrics 365 Main Street,Fastmetrics LLC,San Francisco,San Francisco,50444,12.4,0.18853,0.00441,9510342,207001,9717344,12061517,proxy,proxy,False
+site:usa/california/san-francisco/cyxtera-sfo3b,Csquare - Silicon Valley SFO3-B,Csquare,Santa Clara,San Francisco,10687,2.63,0.18853,0.00532,2014849,52964,2067813,2555337,official,proxy,False
+site:usa/california/san-francisco/guadalupe-quarry-redevelopment-project,Guadalupe Quarry Redevelopment Project,Orchard Partners,San Mateo,San Francisco,230844,56.76,0.18853,0.004030000000000001,43521638,865886,44387524,55196434,proxy,proxy,False
+site:usa/california/san-francisco/level3-san-francisco,Lumen San Francisco 1,Lumen,San Francisco,San Francisco,53329,13.11,0.18853,0.00441,10054259,218854,10273113,12751341,modeled,proxy,False
+site:usa/california/san-francisco/level3-san-francisco3,Lumen San Francisco 3,Lumen,San Francisco,San Francisco,134445,33.06,0.18853,0.00441,25347276,551893,25899169,32146751,proxy,proxy,False
+site:usa/california/san-francisco/hosting-san-francisco,Data Canopy - San Francisco,Data Canopy,San Francisco,San Francisco,44352,10.91,0.18853,0.00441,8361801,182128,8543929,10604877,modeled,proxy,False
+site:usa/california/san-francisco/jma-wired,360 Spear Street,Harvest Properties,San Francisco,San Francisco,230844,56.76,0.18853,0.00441,43521638,947532,44469170,55196434,proxy,proxy,False
+site:usa/california/fremont/t5-data-centers-t5silicon-valley,T5 Data Centers - T5@Silicon Valley,T5 Data Centers,Alameda,Fremont,10687,2.63,0.18853,0.00265,2014849,26382,2041231,2555337,official,modeled,False
+site:usa/california/fremont/prime-hayward,Prime Hayward SJC01,Prime Data Centers,Alameda,Fremont,213744,52.56,0.18853,0.00265,40297729,527247,40824976,51107703,official,modeled,False
+site:usa/california/fremont/he-freemont1,Hurricane Electric Fremont 1,Hurricane Electric,Alameda,Fremont,57711,14.19,0.18853,0.00265,10880409,142345,11022754,13799108,proxy,proxy,False
+site:usa/california/fremont/he-freemont2,Hurricane Electric Fremont 2,Hurricane Electric,Santa Clara,Fremont,266753,65.59,0.18853,0.00532,50291658,1320877,51612535,63782530,proxy,proxy,False
+site:usa/california/fremont/37887-shinn-street,37887 Shinn Street,Valley Oak Partners,Alameda,Fremont,961848,236.52,0.18853,0.00265,181339781,2372613,183712394,229984663,announced,modeled,True
+site:usa/california/fremont/apple-newark-data-center,Apple Newark Data Center,Apple,Alameda,Fremont,591430,145.43,0.18853,0.00265,111503883,1458858,112962741,141415098,modeled,proxy,False
+site:usa/california/riverside/aisonet,Viridio Solar Powered Data Center,Viridio,Riverside,Riverside,2838,2.1,0.18853,0.00261,535056,20748,555804,678586,proxy,proxy,False
+site:usa/california/riverside/cogent-data-center-palm-springs,Cogent Data Center - Palm Springs,"Cogent Communications, Inc.",Riverside,Riverside,6268,4.64,0.18853,0.00261,1181723,45843,1227566,1498723,proxy,proxy,False
+site:usa/california/riverside/marquisnet-riverside,Acorn Technology Services Data Center,Acorn Technology Services,Riverside,Riverside,141912,105.12,0.18853,0.00261,26755050,1038578,27793627,33932163,proxy,proxy,False
+site:usa/california/riverside/level3-riverside1,Lumen Riverside 1,Lumen,Riverside,Riverside,59012,43.71,0.18853,0.00261,11125691,431852,11557542,14110187,modeled,proxy,False
+site:usa/california/hayward/cogent-data-center-livermore,Cogent Data Center - Livermore,"Cogent Communications, Inc.",Contra Costa,Hayward,11649,2.86,0.18853,0.00221,2196217,23926,2220143,2785358,proxy,proxy,False
+site:usa/california/hayward/stack-infrastructure-svy03a,STACK Infrastructure SVY03A,STACK INFRASTRUCTURE,Alameda,Hayward,229989,56.55,0.18853,0.00265,43360442,567272,43927715,54991997,modeled,proxy,False
+site:usa/california/hayward/lumen-hayward-1,Lumen Hayward 1,Lumen,Alameda,Hayward,53329,13.11,0.18853,0.00265,10054259,131511,10185770,12751341,modeled,proxy,False
+site:usa/california/el-segundo/200-north-nash-street,200 North Nash Street (LAX11),Digital Realty,Los Angeles,El Segundo,101467,75.16,0.18853,0.0027600000000000003,19129845,785252,19915097,24261478,proxy,proxy,False
+site:usa/california/el-segundo/equinix-el-segundo,Equinix LA4,Equinix,Los Angeles,El Segundo,149481,110.73,0.18853,0.0027600000000000003,28182054,1156878,29338931,35741965,modeled,proxy,False
+site:usa/california/el-segundo/evocative-lax10,Evocative LAX10,Evocative Data Centers,Los Angeles,El Segundo,160834,119.14,0.18853,0.0027600000000000003,30322465,1244743,31567208,38456547,proxy,proxy,False
+site:usa/california/san-luis-obispo/h5-san-luis-obispo,H5 Data Centers San Luis Obispo,H5 Data Centers,San Luis Obispo,San Luis Obispo,92765,22.81,0.18853,0.00432,17489234,373011,17862245,22180768,modeled,proxy,False
+site:usa/california/san-luis-obispo/sbp1,Digital West Data Center,Digital West Networks,San Luis Obispo,San Luis Obispo,128246,31.54,0.18853,0.00432,24178562,515773,24694335,30664526,proxy,proxy,False
+site:usa/california/san-luis-obispo/level3-san-luis-obispo1,Lumen San Luis Obispo 1,Lumen,San Luis Obispo,San Luis Obispo,53329,13.11,0.18853,0.00432,10054259,214388,10268647,12751341,modeled,proxy,False
+site:usa/california/san-luis-obispo/level3-san-luis-obispo2,Lumen San Luis Obispo 2,Lumen,San Luis Obispo,San Luis Obispo,53329,13.11,0.18853,0.00432,10054259,214388,10268647,12751341,modeled,proxy,False
+site:usa/california/bakersfield/golden-valley-technology-hub,Golden Valley Technology Hub,Beacon AI Centers,Kern,Bakersfield,2137440,525.6,0.18853,0.00383,402977291,7620216,410597507,511077029,announced,proxy,True
+site:usa/california/bakersfield/nygc-bakersfield,NYGC Bakersfield,NewYork GreenCloud,Kern,Bakersfield,1923696,473.04,0.18853,0.00383,362679562,6858194,369537756,459969326,announced,proxy,True
+site:usa/california/bakersfield/twtc-bakersfield,Lumen Bakersfield 2,Lumen,Kern,Bakersfield,53329,13.11,0.18853,0.00383,10054259,190070,10244330,12751341,modeled,proxy,False
+site:usa/california/bakersfield/level3-bakerfield1,Lumen Bakerfield 1,Lumen,Kern,Bakersfield,53329,13.11,0.18853,0.00383,10054259,190070,10244330,12751341,modeled,proxy,False
+site:usa/california/modesto/ayera-city-tower,Ayera Modesto City Tower,"Ayera Technologies, Inc.",Stanislaus,Modesto,128246,31.54,0.18853,0.0027600000000000003,24178562,329522,24508084,30664526,proxy,proxy,False
+site:usa/california/modesto/level3-modesto,Lumen Modesto,Lumen,Stanislaus,Modesto,53329,13.11,0.18853,0.0027600000000000003,10054259,136970,10191229,12751341,modeled,proxy,False
+site:usa/california/fresno/unwired-fat1,Unwired FAT1,unWired Broadband,Fresno,Fresno,128246,31.54,0.18853,0.00294,24178562,351012,24529574,30664526,proxy,proxy,False
+site:usa/california/fresno/level3-fresno1,Lumen Fresno 1,Lumen,Fresno,Fresno,53329,13.11,0.18853,0.00294,10054259,145903,10200162,12751341,modeled,proxy,False
+site:usa/california/fresno/twtc-fresno,Lumen Fresno 2,Lumen,Fresno,Fresno,53329,13.11,0.18853,0.00294,10054259,145903,10200162,12751341,modeled,proxy,False
+site:usa/california/santa-barbara/santa-barbara,Impulse Santa Barbara,Impulse Advanced Communications,Santa Barbara,Santa Barbara,128246,31.54,0.18853,0.00525,24178562,626807,24805369,30664526,proxy,proxy,False
+site:usa/california/santa-barbara/level3-santa-barbara,Lumen Santa Barbara,Lumen,Santa Barbara,Santa Barbara,53329,13.11,0.18853,0.00525,10054259,260540,10314800,12751341,modeled,proxy,False
+site:usa/california/el-centro/calethos-site-2-building-5,CalEthos Site 2 - Building 5,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-2-building-2,CalEthos Site 2 - Building 2,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-2-building-3,CalEthos Site 2 - Building 3,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-1-building-1,CalEthos Site 1 - Building 1,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-1-building-4,CalEthos Site 1 - Building 4,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-2-building-1,CalEthos Site 2 - Building 1,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-2-building-4,CalEthos Site 2 - Building 4,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-1-building-3,CalEthos Site 1 - Building 3,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-1-building-2,CalEthos Site 1 - Building 2,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/el-centro/calethos-site-1-building-5,CalEthos Site 1 - Building 5,"CalEthos, Inc.",Imperial,El Centro,128246,31.54,0.18853,0.00263,24178562,314001,24492563,30664526,proxy,proxy,False
+site:usa/california/imperial/imperial-data-center,Imperial Data Center,Imperial Valley Computer Manufacturing,Imperial,Imperial,2137440,525.6,0.18853,0.00263,402977291,5232681,408209972,511077029,announced,modeled,True
+site:usa/california/jackson-ca/nygc-buena-vista,NYGC Buena Vista,NewYork GreenCloud,Amador,Jackson Ca,128246,31.54,0.18853,0.0045000000000000005,24178562,537263,24715826,30664526,proxy,proxy,False
+site:usa/california/hawthorne/evoque-hawthorne-lax1,Csquare - Los Angeles LAX4-A,Csquare,Los Angeles,Hawthorne,136236,100.92,0.18853,0.0027600000000000003,25684938,1054386,26739324,32574992,modeled,proxy,False
+site:usa/california/loyalton/nygc-loyalton,NYGC Loyalton,NewYork GreenCloud,Sierra,Loyalton,769478,189.22,0.18853,0.0030399999999999997,145071749,2177478,147249227,183987635,announced,proxy,True
+site:usa/california/oakland/720-2nd-st,720 2nd Street (OAK10),Digital Realty,Alameda,Oakland,157957,38.84,0.18853,0.00265,29780057,389617,30169674,37768636,modeled,proxy,False
+site:usa/california/burbank/3015-winona-avenue,3015 Winona Avenue (BUR10),Digital Realty,Los Angeles,Burbank,61259,45.38,0.18853,0.0027600000000000003,11549323,474118,12023442,14647460,proxy,proxy,False
+site:usa/california/eureka/edgeconnex-arcata-edcacv01,EdgeConneX Arcata - EDCACV01,EdgeConneX,Humboldt,Eureka,82505,20.29,0.18853,0.00328,15554889,251924,15806812,19727529,modeled,proxy,False
+site:usa/california/tustin/level3-tustin,Lumen Tustin,Lumen,Orange,Tustin,121571,90.05,0.18853,0.0020399999999999997,22920106,695388,23615494,29068486,proxy,proxy,False
+site:usa/california/mountain-view/layer42-networks,Astound Mountain View DC,Astound Business,Santa Clara,Mountain View,128246,31.54,0.18853,0.00532,24178562,635165,24813727,30664526,proxy,proxy,False
+site:usa/california/emeryville/level3-oakland,Lumen Oakland,Lumen,Alameda,Emeryville,53329,13.11,0.18853,0.00265,10054259,131511,10185770,12751341,modeled,proxy,False
+site:usa/california/emeryville/level3-5000-hollis,Lumen Emeryville 1,Lumen,Alameda,Emeryville,53329,13.11,0.18853,0.00265,10054259,131511,10185770,12751341,modeled,proxy,False
+site:usa/california/goleta/goleta,Impulse Goleta,Impulse Advanced Communications,Santa Barbara,Goleta,128246,31.54,0.18853,0.00525,24178562,626807,24805369,30664526,proxy,proxy,False
+site:usa/california/santa-cruz/gotnet,Got.Net Santa Cruz,Got.Net,Santa Cruz,Santa Cruz,128246,31.54,0.18853,0.005889999999999999,24178562,703218,24881780,30664526,proxy,proxy,False
+site:usa/california/manchester-ca/level3-manchester1,Lumen Manchester 1,Lumen,Mendocino,Manchester Ca,53329,13.11,0.18853,0.0042,10054259,208432,10262692,12751341,modeled,proxy,False
