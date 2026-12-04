@@ -1,15 +1,77 @@
-import CaliforniaMap from "./components/map/CaliforniaMap";
+import { ArrowRight } from "@carbon/icons-react";
+import { geoMercator, geoPath } from "d3-geo";
+import type { Feature } from "geojson";
+import Link from "next/link";
+import Legend from "./components/Legend";
+import { CATEGORIES, shapePath } from "./lib/categories";
+import california from "./lib/data/california.json";
 import { getPoints } from "./lib/data/points";
+import styles from "./home.module.css";
+
+const feature = california as Feature;
+const projection = geoMercator().fitSize([400, 390], feature);
+const outline = geoPath(projection)(feature) ?? "";
 
 export default async function Home() {
   const points = await getPoints();
+  const districtMarkers: string[] = [];
+  const otherMarkers = [];
+
+  for (const point of points) {
+    const [x, y] = (projection([point.lng, point.lat]) ?? [0, 0]).map(Math.round);
+    if (point.category === "district") {
+      districtMarkers.push(shapePath("circle", x, y, 1.5));
+    } else {
+      otherMarkers.push({ id: point.id, x, y, ...CATEGORIES[point.category] });
+    }
+  }
+
   return (
-    <main id="main-content" className="mx-auto w-full max-w-[99rem] px-4 pb-16 pt-[calc(3rem+2rem)] md:px-8">
-      <p className="type-label-01 text-[var(--cds-text-secondary)]">California funding</p>
-      <h1 className="type-heading-05 mt-2 mb-8">
-        Data centers vs. public school districts &amp; libraries
-      </h1>
-      <CaliforniaMap points={points} />
+    <main id="main-content" tabIndex={-1} className={styles.home}>
+      <div className={styles.hero}>
+        <header className={styles.intro}>
+          <h1>California Funding Map</h1>
+          <p>
+            Explore what it costs to build and run a data center alongside
+            funding for nearby public school districts and libraries.
+          </p>
+          <div className={styles.action}>
+            <Link href="/map" className="cds--btn cds--btn--primary">
+              Explore the map
+              <ArrowRight className="cds--btn__icon" aria-hidden="true" />
+            </Link>
+          </div>
+        </header>
+
+        <figure className={`cds--g100 ${styles.preview}`}>
+          <svg aria-hidden="true" viewBox="-20 -20 440 430">
+            <path d={outline} fill="#2b3848" stroke="#61809c" />
+            <path d={districtMarkers.join("")} fill="var(--cat-district)" opacity={0.8} />
+            {otherMarkers.map(({ id, shape, color, x, y }) => (
+              <path key={id} d={shapePath(shape, x, y, 5)} fill={color} stroke="#161d27" strokeWidth={1.5} />
+            ))}
+          </svg>
+          <figcaption className={styles.caption}><Legend /></figcaption>
+        </figure>
+      </div>
+
+      <section aria-label="About the map" className={styles.guide}>
+        <div>
+          <h2>How to read the map</h2>
+          <p>
+            Pick a marker or search by name to see its figures, the closest
+            location it’s paired with, and the distance between them.
+          </p>
+        </div>
+        <div>
+          <h2>Where the figures come from</h2>
+          <p>
+            District figures are budgeted revenue for 2025–26. Library funding
+            and data center costs are illustrative. The calculator lets you
+            adjust construction costs and annual upkeep.
+          </p>
+        </div>
+      </section>
     </main>
   );
 }
