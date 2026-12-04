@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import AppTheme from "./components/AppTheme";
 import AppHeader from "./components/AppHeader";
+import AppFooter from "./components/AppFooter";
 
 export const metadata: Metadata = {
   title: "California Funding Map",
@@ -15,6 +16,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AppTheme>
           <AppHeader />
           {children}
+          <AppFooter />
         </AppTheme>
       </body>
     </html>

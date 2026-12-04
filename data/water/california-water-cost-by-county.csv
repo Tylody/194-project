@@ -1,0 +1,59 @@
+county,systems_with_bills,median_monthly_bill_usd,cost_cents_per_liter
+Alameda,11,44.99,0.265
+Alpine,4,80.41,0.473
+Amador,14,76.49,0.450
+Butte,29,48.80,0.287
+Calaveras,15,63.69,0.375
+Colusa,9,44.22,0.260
+Contra Costa,22,37.50,0.221
+Del Norte,8,47.65,0.280
+El Dorado,14,57.85,0.340
+Fresno,50,50.00,0.294
+Glenn,7,43.95,0.259
+Humboldt,37,55.70,0.328
+Imperial,14,44.60,0.263
+Inyo,22,55.76,0.328
+Kern,135,65.02,0.383
+Kings,8,54.13,0.319
+Lake,29,61.22,0.360
+Lassen,10,45.93,0.270
+Los Angeles,157,46.91,0.276
+Madera,48,77.87,0.458
+Marin,9,81.81,0.482
+Mariposa,5,60.00,0.353
+Mendocino,28,71.37,0.420
+Merced,15,51.86,0.305
+Modoc,4,35.38,0.208
+Mono,14,68.76,0.405
+Monterey,113,80.00,0.471
+Napa,16,91.43,0.538
+Nevada,15,94.96,0.559
+Orange,33,34.66,0.204
+Placer,46,71.32,0.420
+Plumas,19,59.20,0.348
+Riverside,57,44.31,0.261
+Sacramento,38,35.36,0.208
+San Benito,19,86.22,0.507
+San Bernardino,98,49.20,0.290
+San Diego,54,64.60,0.380
+San Francisco,5,74.99,0.441
+San Joaquin,50,48.32,0.284
+San Luis Obispo,57,73.40,0.432
+San Mateo,26,68.46,0.403
+Santa Barbara,49,89.25,0.525
+Santa Clara,53,90.31,0.532
+Santa Cruz,38,100.00,0.589
+Shasta,35,50.67,0.298
+Sierra,8,51.67,0.304
+Siskiyou,20,45.78,0.269
+Solano,16,46.90,0.276
+Sonoma,90,75.00,0.441
+Stanislaus,31,46.85,0.276
+Sutter,5,34.35,0.202
+Tehama,23,40.00,0.235
+Trinity,9,40.05,0.236
+Tulare,64,44.00,0.259
+Tuolumne,33,77.71,0.457
+Ventura,50,48.35,0.285
+Yolo,12,57.38,0.338
+Yuba,12,57.58,0.339

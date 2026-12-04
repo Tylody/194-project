@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# full OpenEI export exceeds GitHub 100 MB limit; committed as split parts instead
+/data/electricity/openei-utility-rate-database.csv
