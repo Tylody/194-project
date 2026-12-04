@@ -8,7 +8,7 @@ import { geoMercator, geoPath } from "d3-geo";
 import type { Feature } from "geojson";
 import california from "../../lib/data/california.json";
 import type { FundingPoint } from "../../lib/types";
-import { nearestCounterpart } from "../../lib/geo";
+import { nearestCounterparts } from "../../lib/geo";
 import DetailPanel from "../DetailPanel";
 import Legend from "../Legend";
 import { CATEGORIES } from "../../lib/categories";
@@ -25,6 +25,8 @@ const motionMs = (ms: number) =>
 
 export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  // Which of the selected point's nearby counterparts is being shown (0 = closest).
+  const [nearbyIndex, setNearbyIndex] = useState(0);
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   const svgRef = useRef<SVGSVGElement>(null);
@@ -65,14 +67,26 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
 
   const hovered = points.find((p) => p.id === hoveredId) ?? null;
   const selected = points.find((p) => p.id === selectedId) ?? null;
-  const paired = useMemo(
-    () => (selected ? nearestCounterpart(selected, points) : null),
+  const nearby = useMemo(
+    () => (selected ? nearestCounterparts(selected, points) : []),
     [selected, points],
   );
+  const paired = nearby[nearbyIndex] ?? null;
+
+  const selectPoint = (id: string | null) => {
+    setSelectedId(id);
+    setNearbyIndex(0);
+  };
+  /** Move through the nearby list, wrapping around at either end. */
+  const stepNearby = (delta: number) =>
+    setNearbyIndex((i) => (i + delta + nearby.length) % nearby.length);
 
   return (
     <div className="flex flex-col items-start gap-8 md:flex-row">
-      <Tile role="region" aria-label="Map" className="relative w-full !p-4 md:w-1/2 md:shrink-0">
+      {/* With a point selected, drop the map by the height of the "Back to all locations"
+          button (a small Carbon button, 2rem) so it starts level with the first detail card.
+          "!" beats Carbon's unlayered margin reset. */}
+      <Tile role="region" aria-label="Map" className={`relative w-full !p-4 md:w-1/2 md:shrink-0 ${selected ? "md:!mt-8" : ""}`}>
         <div className="absolute right-4 top-4 z-10 flex flex-col border border-[var(--cds-border-subtle-01)] bg-[var(--cds-layer-01)]">
           <IconButton kind="ghost" size="md" label="Zoom in" align="left" onClick={() => zoomBy(1.6)}>
             <ZoomIn />
@@ -91,7 +105,7 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
           viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
           preserveAspectRatio="xMidYMid meet"
           className="w-full max-h-[70vh] cursor-grab touch-none active:cursor-grabbing"
-          onClick={() => setSelectedId(null)}
+          onClick={() => selectPoint(null)}
         >
           <title id="map-title">Map of California funding locations</title>
           <desc id="map-desc">
@@ -117,7 +131,7 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
           {points.map((p) => {
             const [x, y] = project(p);
             return (
-              <MapPoint key={p.id} point={p} x={x} y={y} selected={p.id === selectedId} highlighted={p.id === paired?.point.id} scale={t.k} hovered={p.id === hoveredId} onHover={setHoveredId} onSelect={setSelectedId} />
+              <MapPoint key={p.id} point={p} x={x} y={y} selected={p.id === selectedId} highlighted={p.id === paired?.point.id} scale={t.k} hovered={p.id === hoveredId} onHover={setHoveredId} onSelect={selectPoint} />
             );
           })}
           </g>
@@ -127,7 +141,7 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
           <Legend />
         </div>
       </Tile>
-      <DetailPanel point={selected} paired={paired} points={points} onSelect={setSelectedId} hoveredId={hoveredId} onHover={setHoveredId} onClear={() => setSelectedId(null)} />
+      <DetailPanel point={selected} paired={paired} nearbyIndex={nearbyIndex} nearbyCount={nearby.length} onStep={stepNearby} points={points} onSelect={selectPoint} hoveredId={hoveredId} onHover={setHoveredId} onClear={() => selectPoint(null)} />
     </div>
   );
 }

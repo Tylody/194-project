@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Button, Tag } from "@carbon/react";
-import { ArrowLeft } from "@carbon/icons-react";
+import { Button, IconButton, Tag } from "@carbon/react";
+import { ArrowLeft, ChevronLeft, ChevronRight } from "@carbon/icons-react";
 import type { FundingPoint } from "../lib/types";
 import PointList from "./PointList";
 import DetailCard from "./DetailCard";
@@ -10,6 +10,9 @@ import DetailCard from "./DetailCard";
 interface Props {
   point: FundingPoint | null;
   paired: { point: FundingPoint; km: number } | null;
+  nearbyIndex: number;
+  nearbyCount: number;
+  onStep: (delta: number) => void;
   points: FundingPoint[];
   onSelect: (id: string) => void;
   hoveredId: string | null;
@@ -17,7 +20,7 @@ interface Props {
   onClear: () => void;
 }
 
-export default function DetailPanel({ point, paired, points, onSelect, hoveredId, onHover, onClear }: Props) {
+export default function DetailPanel({ point, paired, nearbyIndex, nearbyCount, onStep, points, onSelect, hoveredId, onHover, onClear }: Props) {
   const listRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
 
@@ -57,15 +60,33 @@ export default function DetailPanel({ point, paired, points, onSelect, hoveredId
               Back to all locations
             </Button>
             {paired && (
-              <Tag type="gray" size="md">
-                Nearest {point.category === "datacenter" ? "school/library" : "data center"}:{" "}
-                {Math.round(paired.km * 0.621371)} mi away
-              </Tag>
+              <div className="ml-auto flex items-center gap-2">
+                {/* Announced politely so screen readers hear the result of the arrows. */}
+                <div aria-live="polite">
+                  <Tag type="gray" size="md">
+                    {nearbyCount > 1
+                      ? `School ${nearbyIndex + 1} of ${nearbyCount}`
+                      : `Nearest ${point.category === "datacenter" ? "school" : "data center"}`}
+                    : {Math.round(paired.km * 0.621371)} mi away
+                    {nearbyCount > 1 && <span className="cds--visually-hidden">, {paired.point.name}</span>}
+                  </Tag>
+                </div>
+                {nearbyCount > 1 && (
+                  <div className="flex">
+                    <IconButton kind="ghost" size="sm" label="Previous school" align="bottom" onClick={() => onStep(-1)}>
+                      <ChevronLeft />
+                    </IconButton>
+                    <IconButton kind="ghost" size="sm" label="Next school" align="bottom-right" onClick={() => onStep(1)}>
+                      <ChevronRight />
+                    </IconButton>
+                  </div>
+                )}
+              </div>
             )}
           </div>
           <div className="flex flex-col gap-4">
-            <DetailCard point={left} headingRef={left.id === point.id ? headingRef : undefined} />
-            {right && <DetailCard point={right} headingRef={right.id === point.id ? headingRef : undefined} />}
+            <DetailCard key={left.id} point={left} headingRef={left.id === point.id ? headingRef : undefined} />
+            {right && <DetailCard key={right.id} point={right} headingRef={right.id === point.id ? headingRef : undefined} />}
           </div>
         </>
       )}
