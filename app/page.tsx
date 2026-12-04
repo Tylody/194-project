@@ -66,11 +66,22 @@ export default async function Home() {
         <div>
           <h2>Where the figures come from</h2>
           <p>
-            District figures come from 2025–26 adopted budgets. Data center
-            estimates use modeled usage and published electricity and water
-            prices. Announced sites are labeled in the map details.
+            District figures are one year of budgeted revenue from 2025–26
+            adopted budgets. Announced data centers are labeled in the map details.
           </p>
         </div>
+        <section aria-labelledby="calculation-heading" className={styles.calculation}>
+          <h2 id="calculation-heading">How the calculator works</h2>
+          <p>
+            Annual utilities are estimated electricity use at California’s
+            industrial rate plus estimated water use at a county household rate.
+            The electricity estimate assumes full load year-round.
+          </p>
+          <p>
+            The calculator multiplies annual utilities by the number of years you
+            enter, then adds a one-time construction cost if you enter one.
+          </p>
+        </section>
       </section>
     </main>
   );

@@ -1,5 +1,8 @@
 import type { FundingPoint } from "./types";
 
+export const MAP_WIDTH = 600;
+export const MAP_HEIGHT = 700;
+
 const R_KM = 6371;
 const rad = (d: number) => (d * Math.PI) / 180;
 
