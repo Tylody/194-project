@@ -1,4 +1,4 @@
-export type Category = "district" | "library" | "datacenter";
+export type Category = "district" | "datacenter";
 
 export interface FundingPoint {
   id: string;
@@ -8,7 +8,7 @@ export interface FundingPoint {
   category: Category;
   lat: number;
   lng: number;
-  /** Funding in US dollars. */
+  /** Budgeted revenue or estimated annual utility costs in US dollars. */
   funding: number;
   /** Period the figure covers, e.g. "2025-26 adopted budget". */
   period: string;

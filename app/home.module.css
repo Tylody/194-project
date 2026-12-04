@@ -79,6 +79,10 @@
   line-height: 1.5;
 }
 
+.calculation {
+  grid-column: 1 / -1;
+}
+
 @media (min-width: 48rem) {
   .hero,
   .guide {

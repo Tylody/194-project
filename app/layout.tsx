@@ -6,7 +6,7 @@ import AppFooter from "./components/AppFooter";
 
 export const metadata: Metadata = {
   title: "California Funding Map",
-  description: "Data center and AI funding versus school and library funding in California",
+  description: "Compare estimated data center utility costs with California school district revenue.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

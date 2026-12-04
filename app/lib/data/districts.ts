@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { FundingPoint } from "../types";
+import { parseCsv } from "./csv";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 const FUNDING_CSV = "california_district_funding_2025-26.csv";
@@ -12,51 +13,6 @@ const REVENUE_COLUMNS = [
   ["other_state_revenue_usd", "Other state"],
   ["other_local_revenue_usd", "Other local"],
 ] as const;
-
-/** Minimal RFC 4180 parser: handles quoted fields with commas and escaped quotes. */
-function parseCsv(text: string): Record<string, string>[] {
-  const rows: string[][] = [];
-  let row: string[] = [];
-  let field = "";
-  let quoted = false;
-  const endField = () => {
-    row.push(field);
-    field = "";
-  };
-  const endRow = () => {
-    endField();
-    rows.push(row);
-    row = [];
-  };
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (quoted) {
-      if (ch === '"' && text[i + 1] === '"') {
-        field += '"';
-        i++;
-      } else if (ch === '"') {
-        quoted = false;
-      } else {
-        field += ch;
-      }
-    } else if (ch === '"') {
-      quoted = true;
-    } else if (ch === ",") {
-      endField();
-    } else if (ch === "\n" || ch === "\r") {
-      if (ch === "\r" && text[i + 1] === "\n") i++;
-      endRow();
-    } else {
-      field += ch;
-    }
-  }
-  if (field || row.length) endRow();
-  const [header, ...body] = rows;
-  return body.map((cells) => {
-    if (cells.length !== header.length) throw new Error(`CSV row has ${cells.length} fields, expected ${header.length}`);
-    return Object.fromEntries(header.map((h, i) => [h, cells[i]]));
-  });
-}
 
 const read = (file: string) => parseCsv(readFileSync(path.join(DATA_DIR, file), "utf-8"));
 

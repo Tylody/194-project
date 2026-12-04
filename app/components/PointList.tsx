@@ -55,7 +55,7 @@ export default function PointList({
         />
         {/* Announces result counts as the user types (WCAG 4.1.3). */}
         <p role="status" className="cds--visually-hidden">
-          {query.trim() ? `${total.toLocaleString()} ${total === 1 ? "location" : "locations"} found` : ""}
+          {query.trim() ? `${total.toLocaleString("en-US")} ${total === 1 ? "location" : "locations"} found` : ""}
         </p>
       </div>
       {byCategory.map(({ cat, items }) => {
@@ -70,7 +70,8 @@ export default function PointList({
               label={
                 <span className="flex items-center gap-2">
                   <Swatch color={color} shape={shape} />
-                  {label} ({items.length.toLocaleString()}){items.length > 1 && " · highest funding first"}
+                  {label} ({items.length.toLocaleString("en-US")})
+                  {items.length > 1 && (cat === "datacenter" ? " · highest estimated utility cost first" : " · highest funding first")}
                 </span>
               }
             >
@@ -110,7 +111,7 @@ export default function PointList({
                 className="mt-2"
                 onClick={() => setShown((s) => ({ ...s, [cat]: limit + 25 }))}
               >
-                Show {Math.min(25, items.length - limit)} more of {(items.length - limit).toLocaleString()}
+                Show {Math.min(25, items.length - limit)} more of {(items.length - limit).toLocaleString("en-US")}
               </Button>
             )}
           </div>

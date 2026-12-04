@@ -22,20 +22,28 @@ export default function DetailCard({ point, headingRef }: { point: FundingPoint;
       <h2 id={`detail-${point.id}`} ref={headingRef} tabIndex={-1} className="type-heading-03 mt-2 focus:outline-none focus-visible:outline-2 focus-visible:outline-[var(--cds-focus)]">{point.name}</h2>
       {point.subtitle && <p className="type-body-01 text-[var(--cds-text-secondary)]">{point.subtitle}</p>}
       <p className="type-heading-06 mt-4">
-        <span className="cds--visually-hidden">Funding: </span>
+        <span className="cds--visually-hidden">
+          {point.category === "datacenter" ? "Estimated annual utility costs: " : "Funding: "}
+        </span>
         {usd.format(point.funding)}
       </p>
       <p className="type-helper-01 mt-1">
         {point.period} · Source: {point.source}
       </p>
+      {point.category === "datacenter" && (
+        <p className="type-body-01 mt-2 text-[var(--cds-text-secondary)]">
+          Electricity assumes full load year-round at a statewide industrial rate.
+          Water uses modeled consumption and a county household-rate proxy.
+        </p>
+      )}
       {point.breakdown?.map((g) => (
         <CostBreakdown key={g.title} group={g} color={color} />
       ))}
-      {construction && upkeep && (
+      {point.category === "datacenter" && upkeep && (
         <CostCalculator
           key={point.id}
-          construction={construction.items.reduce((total, item) => total + item.amount, 0)}
-          annualUpkeep={upkeep.items.reduce((total, item) => total + item.amount, 0)}
+          construction={construction?.items.reduce((total, item) => total + item.amount, 0)}
+          annualUtilities={point.funding}
         />
       )}
     </Tile>

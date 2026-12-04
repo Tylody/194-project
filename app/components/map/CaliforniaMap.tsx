@@ -4,11 +4,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { select } from "d3-selection";
 import "d3-transition";
 import { zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
-import { geoMercator, geoPath } from "d3-geo";
-import type { Feature } from "geojson";
-import california from "../../lib/data/california.json";
 import type { FundingPoint } from "../../lib/types";
-import { nearestCounterparts } from "../../lib/geo";
+import { MAP_HEIGHT as HEIGHT, MAP_WIDTH as WIDTH, nearestCounterparts } from "../../lib/geo";
 import DetailPanel from "../DetailPanel";
 import Legend from "../Legend";
 import { CATEGORIES } from "../../lib/categories";
@@ -16,14 +13,19 @@ import MapPoint from "./MapPoint";
 import { IconButton, Tile } from "@carbon/react";
 import { ZoomIn, ZoomOut, ZoomReset } from "@carbon/icons-react";
 
-const WIDTH = 600;
-const HEIGHT = 700;
-
 /** Skip zoom animations for users who ask for reduced motion (WCAG 2.3.3). */
 const motionMs = (ms: number) =>
   window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : ms;
 
-export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
+export default function CaliforniaMap({
+  points,
+  outline,
+  positions,
+}: {
+  points: FundingPoint[];
+  outline: string;
+  positions: Record<string, [number, number]>;
+}) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   // Which of the selected point's nearby counterparts is being shown (0 = closest).
   const [nearbyIndex, setNearbyIndex] = useState(0);
@@ -55,15 +57,6 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
     if (svgRef.current && zoomRef.current)
       select(svgRef.current).transition().duration(motionMs(300)).call(zoomRef.current.transform, zoomIdentity);
   };
-
-  const { outline, project } = useMemo(() => {
-    const feature = california as Feature;
-    const projection = geoMercator().fitSize([WIDTH, HEIGHT], feature);
-    return {
-      outline: geoPath(projection)(feature) ?? "",
-      project: (p: FundingPoint) => projection([p.lng, p.lat]) ?? [0, 0],
-    };
-  }, []);
 
   const hovered = points.find((p) => p.id === hoveredId) ?? null;
   const selected = points.find((p) => p.id === selectedId) ?? null;
@@ -109,7 +102,7 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
         >
           <title id="map-title">Map of California funding locations</title>
           <desc id="map-desc">
-            {`${points.length.toLocaleString()} locations plotted: ${Object.values(CATEGORIES)
+            {`${points.length.toLocaleString("en-US")} locations plotted: ${Object.values(CATEGORIES)
               .map((c) => c.label)
               .join(", ")}. The same locations can be searched and selected from the lists on this page.`}
           </desc>
@@ -117,10 +110,10 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
           <path d={outline} fill="var(--cds-layer-accent-01)" stroke="var(--cds-border-strong-01)" strokeWidth={1} vectorEffect="non-scaling-stroke" />
           {selected && paired && (
             <line
-              x1={project(selected)[0]}
-              y1={project(selected)[1]}
-              x2={project(paired.point)[0]}
-              y2={project(paired.point)[1]}
+              x1={positions[selected.id][0]}
+              y1={positions[selected.id][1]}
+              x2={positions[paired.point.id][0]}
+              y2={positions[paired.point.id][1]}
               stroke="var(--cds-icon-secondary)"
               strokeWidth={1.5}
               vectorEffect="non-scaling-stroke"
@@ -129,13 +122,13 @@ export default function CaliforniaMap({ points }: { points: FundingPoint[] }) {
             />
           )}
           {points.map((p) => {
-            const [x, y] = project(p);
+            const [x, y] = positions[p.id];
             return (
               <MapPoint key={p.id} point={p} x={x} y={y} selected={p.id === selectedId} highlighted={p.id === paired?.point.id} scale={t.k} hovered={p.id === hoveredId} onHover={setHoveredId} onSelect={selectPoint} />
             );
           })}
           </g>
-          {hovered && <Tooltip text={hovered.name} x={project(hovered)[0] * t.k + t.x} y={project(hovered)[1] * t.k + t.y} />}
+          {hovered && <Tooltip text={hovered.name} x={positions[hovered.id][0] * t.k + t.x} y={positions[hovered.id][1] * t.k + t.y} />}
         </svg>
         <div className="mt-4 border-t border-[var(--cds-border-subtle-01)] pt-4">
           <Legend />
