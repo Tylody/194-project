@@ -1,6 +1,8 @@
+import { ArrowLeft } from "@carbon/icons-react";
 import { geoMercator, geoPath } from "d3-geo";
 import type { Feature } from "geojson";
 import type { Metadata } from "next";
+import Link from "next/link";
 import CaliforniaMap from "../components/map/CaliforniaMap";
 import california from "../lib/data/california.json";
 import { getPoints } from "../lib/data/points";
@@ -22,6 +24,11 @@ export default async function MapPage() {
   );
   return (
     <main id="main-content" tabIndex={-1} className="mx-auto w-full max-w-[99rem] px-4 pb-16 pt-[calc(3rem+2rem)] md:px-8">
+      {/* "!" beats Carbon's unlayered margin reset. */}
+      <Link href="/" className="cds--link !mb-4 gap-2">
+        <ArrowLeft aria-hidden="true" />
+        Return to main page
+      </Link>
       <p className="type-label-01 text-[var(--cds-text-secondary)]">California funding</p>
       <h1 className="type-heading-05 mt-2 mb-8">
         Data centers vs. public school districts

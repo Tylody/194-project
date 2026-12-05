@@ -58,12 +58,19 @@
   background: #161d27;
 }
 
-.guide {
+.details {
   display: grid;
-  gap: 1.5rem clamp(2rem, 5vw, 4.5rem);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 2rem clamp(2rem, 5vw, 4.5rem);
   margin-block-start: clamp(2rem, 5vw, 3.5rem);
   border-block-start: 1px solid var(--cds-border-subtle-01);
   padding-block-start: 1.5rem;
+}
+
+.guide {
+  display: grid;
+  gap: 1.5rem;
 }
 
 .guide h2 {
@@ -79,13 +86,20 @@
   line-height: 1.5;
 }
 
-.calculation {
-  grid-column: 1 / -1;
+/* Carbon links set their own size; match the surrounding text. */
+.guide a {
+  font-size: inherit;
+  line-height: inherit;
 }
 
 @media (min-width: 48rem) {
   .hero,
-  .guide {
+  .details {
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  /* Matches the box's inner padding so both columns' first headings line up. */
+  .guide {
+    padding-block-start: 1rem;
   }
 }

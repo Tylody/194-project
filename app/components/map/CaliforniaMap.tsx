@@ -6,6 +6,7 @@ import "d3-transition";
 import { zoom, zoomIdentity, type ZoomBehavior } from "d3-zoom";
 import type { FundingPoint } from "../../lib/types";
 import { MAP_HEIGHT as HEIGHT, MAP_WIDTH as WIDTH, nearestCounterparts } from "../../lib/geo";
+import AboutBox from "../AboutBox";
 import DetailPanel from "../DetailPanel";
 import Legend from "../Legend";
 import { CATEGORIES } from "../../lib/categories";
@@ -154,15 +155,7 @@ export default function CaliforniaMap({
           <Legend />
         </div>
       </Tile>
-      <Tile role="region" aria-label="About this map" className="w-full !p-4">
-        <p className="type-body-01 text-[var(--cds-text-secondary)]">
-          This map shows California public school districts, placed at their district offices, alongside
-          data centers. District figures are 2025–26 adopted budget revenue. Data center figures are
-          estimated annual electricity and water costs based on modeled usage and typical rates, not
-          actual bills, and some sites are announced but not yet built. Select a data center to step
-          through its five nearest school districts, or a school district to see its nearest data center.
-        </p>
-      </Tile>
+      <AboutBox />
       </div>
       <DetailPanel point={selected} paired={paired} nearbyIndex={nearbyIndex} nearbyCount={nearby.length} onStep={stepNearby} points={points} onSelect={selectFromList} hoveredId={hoveredId} onHover={setHoveredId} onClear={() => selectPoint(null)} />
     </div>

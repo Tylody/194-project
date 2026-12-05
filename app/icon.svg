@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Colors and background follow the home page preview map; the outline is brighter and thicker to read at tab size. -->
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.4" r="0.75">
+      <stop offset="0" stop-color="#243448"/>
+      <stop offset="0.75" stop-color="#243448" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.5" fill="#475469"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="8" fill="#161d27"/>
+  <rect x="1" y="1" width="62" height="62" rx="8" fill="url(#dots)"/>
+  <rect x="1" y="1" width="62" height="62" rx="8" fill="url(#glow)" stroke="#39485a" stroke-width="2"/>
+  <path d="M14.1,5L18,5L24,5.1L28.7,5.1L28.7,15.5L28.7,22.9L34.5,28.1L40,33.2L44.4,37.2L47.5,40.2L53,45.6L53,46.3L53.7,47.2L54.3,48.6L55.2,49.4L54.7,50.1L54,50.5L53.4,51.4L53.6,52.7L53.5,53.5L52.6,54.3L52.9,56.3L53.5,56.3L53.7,57.4L53.5,57.8L52.6,58L46.6,58.5L41.7,59L41.2,58.3L41.1,57.2L40.8,55.8L40.2,54.9L38.7,53.6L36.9,52.4L36.6,52.7L35.9,52.5L36,52L35.2,50.8L34.1,51.1L32.2,50.3L32,49.6L30.7,48.8L29.3,48.8L28.1,48.5L26.6,48.6L25.8,47.9L26,46.4L25.7,46.1L25.9,45L24.7,44.2L24.6,43.1L24.2,43L23.4,42.1L22.9,41.8L22.7,41.2L20.9,38.9L20.1,38.3L20,36.4L20.3,36.6L20.6,35.5L20,34.5L19.2,34.7L18.1,33.8L17.8,33L17.9,32.4L17.3,31.4L17.3,29.9L18.2,29.9L17.8,27.8L17.5,28.1L17.4,29.1L16.5,29.3L15.4,28.5L15.3,27.2L14.6,26.1L13.6,25.4L13.1,24.7L11.8,23.2L12,22.7L11.4,20.8L11.7,19.7L11.3,18.1L10.1,16.4L9,15.5L8.8,14.5L9.9,11.8L10.1,11L9.9,10.3L10.3,8.5L9.9,6.8L9.5,6.4L9.7,5.1Z" fill="#2b3848" stroke="#9cc3e4" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="22.8" cy="23.5" r="7.5" fill="#33b1ff" stroke="#161d27" stroke-width="1.5"/>
+  <path d="M35.5,36.225L44.875,45.6L35.5,54.975L26.125,45.6Z" fill="#ff7eb6" stroke="#161d27" stroke-width="1.5"/>
+</svg>
