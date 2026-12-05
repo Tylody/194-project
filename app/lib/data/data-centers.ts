@@ -45,7 +45,7 @@ export function getDataCenters(): FundingPoint[] {
       category: "datacenter",
       lat: location.lat,
       lng: location.lon,
-      // Use the sum of the displayed whole-dollar amounts for the calculator preset.
+      // The sum of the displayed whole-dollar amounts.
       funding: electricity + water,
       period: "Estimated annual electricity and water",
       source: "Facility usage model, EIA California industrial electricity prices, and county water rates",

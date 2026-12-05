@@ -74,15 +74,15 @@ export default async function Home() {
             </p>
           </div>
           <section aria-labelledby="calculation-heading">
-            <h2 id="calculation-heading">How the calculator works</h2>
+            <h2 id="calculation-heading">How the estimates work</h2>
             <p>
               Annual utilities are estimated electricity use at California’s
               industrial rate plus estimated water use at a county household rate.
               The electricity estimate assumes full load year-round.
             </p>
             <p>
-              The calculator multiplies annual utilities by the number of years you
-              enter, then adds a one-time construction cost if you enter one.
+              The student equivalent divides a data center’s annual utility costs
+              by the paired school district’s funding per student.
             </p>
           </section>
           <section aria-labelledby="maintenance-heading">

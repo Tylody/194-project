@@ -85,8 +85,8 @@ export default function DetailPanel({ point, paired, nearbyIndex, nearbyCount, o
             )}
           </div>
           <div className="flex flex-col gap-4">
-            <DetailCard key={left.id} point={left} headingRef={left.id === point.id ? headingRef : undefined} />
-            {right && <DetailCard key={right.id} point={right} headingRef={right.id === point.id ? headingRef : undefined} />}
+            <DetailCard key={left.id} point={left} counterpart={right} headingRef={left.id === point.id ? headingRef : undefined} />
+            {right && <DetailCard key={right.id} point={right} counterpart={left} headingRef={right.id === point.id ? headingRef : undefined} />}
           </div>
         </>
       )}

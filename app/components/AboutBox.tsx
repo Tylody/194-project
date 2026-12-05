@@ -23,6 +23,7 @@ export default function AboutBox() {
         <li>Data center figures cover only electricity and water, not construction, staffing or maintenance.</li>
         <li>Announced, unbuilt sites show estimates for planned capacity.</li>
         <li>District figures are budgeted revenue across all funds, not actual spending, so they are not a like-for-like comparison with utility costs. Some districts are combined or missing.</li>
+        <li>Funding per student divides all-funds revenue by total enrollment, including some charter students whose budgets are reported separately, so it can be understated. Very small districts can show extreme values.</li>
         <li>Distances are straight lines to district offices, not to individual schools or district boundaries.</li>
       </ul>
       <h2 className="!mt-4 !text-base !font-semibold !leading-6">Sources</h2>
@@ -30,6 +31,10 @@ export default function AboutBox() {
         <li>
           School district revenue: California Department of Education,{" "}
           <Link href="https://viewer.sacs-cde.org/" target="_blank" rel="noopener noreferrer" inline>SACS Data Viewer</Link>, 2025–26 adopted budgets.
+        </li>
+        <li>
+          Student counts: California Department of Education,{" "}
+          <Link href="https://www.cde.ca.gov/ds/ad/filesenrcensus.asp" target="_blank" rel="noopener noreferrer" inline>Census Day Enrollment</Link>, 2025–26.
         </li>
         <li>
           School district names, types and office locations:{" "}

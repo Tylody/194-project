@@ -15,14 +15,14 @@ paired with, and the distance between them.
 District figures are one year of budgeted revenue from 2025–26 adopted budgets.
 Announced data centers are labeled in the map details.
 
-## How the calculator works
+## How the estimates work
 
 Annual utilities are estimated electricity use at California’s industrial rate
 plus estimated water use at a county household rate. The electricity estimate
 assumes full load year-round.
 
-The calculator multiplies annual utilities by the number of years you enter, then
-adds a one-time construction cost if you enter one.
+The student equivalent divides a data center’s annual utility costs by the
+paired school district’s funding per student.
 
 ## Explanation
 
@@ -40,11 +40,13 @@ adds a one-time construction cost if you enter one.
 - Data center figures cover only electricity and water, not construction, staffing or maintenance.
 - Announced, unbuilt sites show estimates for planned capacity.
 - District figures are budgeted revenue across all funds, not actual spending, so they are not a like-for-like comparison with utility costs. Some districts are combined or missing.
+- Funding per student divides all-funds revenue by total enrollment, including some charter students whose budgets are reported separately, so it can be understated. Very small districts can show extreme values.
 - Distances are straight lines to district offices, not to individual schools or district boundaries.
 
 ## Sources
 
 - School district revenue: California Department of Education, [SACS Data Viewer](https://viewer.sacs-cde.org/), 2025–26 adopted budgets.
+- Student counts: California Department of Education, [Census Day Enrollment](https://www.cde.ca.gov/ds/ad/filesenrcensus.asp), 2025–26.
 - School district names, types and office locations: [CDE public school directory](https://www.cde.ca.gov/ds/si/ds/pubschls.asp).
 - Data center names, operators and modeled usage: a facility dataset compiled for this project.
 - Data center building sizes where none was reported: IM3 Open Source Data Center Atlas.

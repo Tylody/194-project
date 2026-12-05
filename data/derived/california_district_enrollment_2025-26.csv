@@ -1,0 +1,927 @@
+district_cds_code,district_name,academic_year,enrollment_total,enrollment_non_charter,enrollment_charter,basis
+01611190000000,Alameda Unified,2025-26,10781,9361,1420,district record
+01611270000000,Albany City Unified,2025-26,3749,3749,0,district record
+01611430000000,Berkeley Unified,2025-26,9398,9398,0,district record
+01611500000000,Castro Valley Unified,2025-26,9713,9713,0,district record
+01750930000000,Dublin Unified,2025-26,12864,12864,0,district record
+01611680000000,Emery Unified,2025-26,610,610,0,district record
+01611760000000,Fremont Unified,2025-26,32883,32499,384,district record
+01611920000000,Hayward Unified,2025-26,19631,17112,2519,district record
+01612000000000,Livermore Valley Joint Unified,2025-26,12988,12988,0,district record
+01612180000000,Mountain House Elementary,2025-26,20,20,0,district record
+01612420000000,New Haven Unified,2025-26,9956,9956,0,district record
+01612340000000,Newark Unified,2025-26,4410,4410,0,district record
+01612590000000,Oakland Unified,2025-26,43484,33891,9593,district record
+01612750000000,Piedmont City Unified,2025-26,2476,2476,0,district record
+01751010000000,Pleasanton Unified,2025-26,13021,13021,0,district record
+01612910000000,San Leandro Unified,2025-26,9020,9020,0,district record
+01613090000000,San Lorenzo Unified,2025-26,8933,7833,1100,district record
+01751190000000,Sunol Glen Unified,2025-26,234,234,0,district record
+02613330000000,Alpine County Unified,2025-26,59,59,0,district record
+03739810000000,Amador County Unified,2025-26,4005,4005,0,district record
+04613820000000,Bangor Union Elementary,2025-26,89,89,0,district record
+04614080000000,Biggs Unified,2025-26,553,494,59,district record
+04614240000000,Chico Unified,2025-26,13974,12185,1789,district record
+04614320000000,Durham Unified,2025-26,1088,1088,0,district record
+04614570000000,Golden Feather Union Elementary,2025-26,68,68,0,district record
+04755070000000,Gridley Unified,2025-26,2072,2072,0,district record
+04614990000000,Manzanita Elementary,2025-26,312,312,0,district record
+04615070000000,Oroville City Elementary,2025-26,2557,1960,597,district record
+04615150000000,Oroville Union High,2025-26,2188,2188,0,district record
+04615230000000,Palermo Union Elementary,2025-26,1335,1335,0,district record
+04615310000000,Paradise Unified,2025-26,2327,1817,510,district record
+04733790000000,Pioneer Union Elementary,2025-26,50,50,0,district record
+04615490000000,Thermalito Union Elementary,2025-26,1549,1549,0,district record
+05615560000000,Bret Harte Union High,2025-26,611,611,0,district record
+05615640000000,Calaveras Unified,2025-26,2848,2848,0,district record
+05615720000000,Mark Twain Union Elementary,2025-26,709,709,0,district record
+05615800000000,Vallecito Union Elementary,2025-26,632,632,0,district record
+06615980000000,Colusa Unified,2025-26,1435,1435,0,district record
+06616060000000,Maxwell Unified,2025-26,336,336,0,district record
+06616140000000,Pierce Joint Unified,2025-26,1423,1423,0,district record
+06616220000000,Williams Unified,2025-26,1294,1294,0,district record
+07616300000000,Acalanes Union High,2025-26,5378,5378,0,district record
+07616480000000,Antioch Unified,2025-26,16081,15159,922,district record
+07616550000000,Brentwood Union Elementary,2025-26,10153,10153,0,district record
+07616630000000,Byron Union Elementary,2025-26,2245,1176,1069,district record
+07616710000000,Canyon Elementary,2025-26,68,68,0,district record
+07616970000000,John Swett Unified,2025-26,1203,1203,0,district record
+07617050000000,Knightsen Elementary,2025-26,640,640,0,district record
+07617130000000,Lafayette Elementary,2025-26,3234,3234,0,district record
+07617210000000,Liberty Union High,2025-26,8256,8256,0,district record
+07617390000000,Martinez Unified,2025-26,3817,3817,0,district record
+07617470000000,Moraga Elementary,2025-26,1784,1784,0,district record
+07617540000000,Mt. Diablo Unified,2025-26,30330,29371,959,district record
+07617620000000,Oakley Union Elementary,2025-26,5114,5114,0,district record
+07617700000000,Orinda Union Elementary,2025-26,2706,2706,0,district record
+07617880000000,Pittsburg Unified,2025-26,10716,10716,0,district record
+07618040000000,San Ramon Valley Unified,2025-26,27986,27986,0,district record
+07618120000000,Walnut Creek Elementary,2025-26,3721,3721,0,district record
+07617960000000,West Contra Costa Unified,2025-26,28616,24760,3856,district record
+08618200000000,Del Norte County Unified,2025-26,3594,3291,303,district record
+09737830000000,Black Oak Mine Unified,2025-26,1217,943,274,district record
+09618380000000,Buckeye Union Elementary,2025-26,11074,3255,7819,district record
+09618460000000,Camino Union Elementary,2025-26,414,385,29,district record
+09618530000000,El Dorado Union High,2025-26,6335,6224,111,district record
+09618790000000,Gold Oak Union Elementary,2025-26,391,391,0,district record
+09618870000000,Gold Trail Union Elementary,2025-26,479,479,0,district record
+09618950000000,Indian Diggings Elementary,2025-26,9,9,0,district record
+09619030000000,Lake Tahoe Unified,2025-26,3363,3363,0,district record
+09619110000000,Latrobe Elementary,2025-26,129,129,0,district record
+09619290000000,Mother Lode Union Elementary,2025-26,807,807,0,district record
+09619450000000,Pioneer Union Elementary,2025-26,276,276,0,district record
+09619520000000,Placerville Union Elementary,2025-26,1210,1210,0,district record
+09619600000000,Pollock Pines Elementary,2025-26,527,527,0,district record
+09619780000000,Rescue Union Elementary,2025-26,3541,3541,0,district record
+09619860000000,Silver Fork Elementary,2025-26,11,11,0,district record
+10619940000000,Alvina Elementary,2025-26,183,0,183,district record
+10620260000000,Big Creek Elementary,2025-26,19,19,0,district record
+10620420000000,Burrel Union Elementary,2025-26,94,94,0,district record
+10755980000000,Caruthers Unified,2025-26,1662,1662,0,district record
+10739650000000,Central Unified,2025-26,16008,16008,0,district record
+10621090000000,Clay Joint Elementary,2025-26,251,251,0,district record
+10621170000000,Clovis Unified,2025-26,44091,43254,837,district record
+10621250000000,Coalinga-Huron Unified,2025-26,4389,4389,0,district record
+10738090000000,Firebaugh-Las Deltas Unified,2025-26,2226,2226,0,district record
+10621580000000,Fowler Unified,2025-26,2556,2556,0,district record
+10621660000000,Fresno Unified,2025-26,70163,66824,3339,district record
+10752340000000,Golden Plains Unified,2025-26,1348,1348,0,district record
+10739990000000,Kerman Unified,2025-26,5261,5261,0,district record
+10622650000000,Kings Canyon Joint Unified,2025-26,9647,9258,389,district record
+10622400000000,Kingsburg Elementary Charter,2025-26,2132,0,2132,district record
+10622570000000,Kingsburg Joint Union High,2025-26,1225,1225,0,district record
+10622810000000,Laton Joint Unified,2025-26,597,597,0,district record
+10751270000000,Mendota Unified,2025-26,3902,3902,0,district record
+10623310000000,Orange Center Elementary,2025-26,1969,249,1720,district record
+10623560000000,Pacific Union Elementary,2025-26,322,322,0,district record
+10623640000000,Parlier Unified,2025-26,3136,3136,0,district record
+10623720000000,Pine Ridge Elementary,2025-26,70,70,0,district record
+10623800000000,Raisin City Elementary,2025-26,514,260,254,district record
+10754080000000,Riverdale Joint Unified,2025-26,1372,1372,0,district record
+10624140000000,Sanger Unified,2025-26,13315,12103,1212,district record
+10624300000000,Selma Unified,2025-26,5772,5772,0,district record
+10752750000000,Sierra Unified,2025-26,1217,1217,0,district record
+10625130000000,Washington Colony Elementary,2025-26,415,415,0,district record
+10767780000000,Washington Unified,2025-26,2569,2271,298,district record
+10625390000000,West Park Elementary,2025-26,448,265,183,district record
+10625470000000,Westside Elementary,2025-26,4702,126,4576,district record
+11625540000000,Capay Joint Union Elementary,2025-26,187,187,0,district record
+11765620000000,Hamilton Unified,2025-26,720,720,0,district record
+11625960000000,Lake Elementary,2025-26,1312,207,1105,district record
+11754810000000,Orland Joint Unified,2025-26,2189,2189,0,district record
+11626380000000,Plaza Elementary,2025-26,221,221,0,district record
+11626460000000,Princeton Joint Unified,2025-26,128,128,0,district record
+11626530000000,Stony Creek Joint Unified,2025-26,53,53,0,district record
+11626610000000,Willows Unified,2025-26,1350,1350,0,district record
+12626790000000,Arcata Elementary,2025-26,1163,442,721,district record
+12626950000000,Big Lagoon Union Elementary,2025-26,14,14,0,district record
+12627030000000,Blue Lake Union Elementary,2025-26,141,141,0,district record
+12627290000000,Bridgeville Elementary,2025-26,40,40,0,district record
+12627370000000,Cuddeback Union Elementary,2025-26,138,138,0,district record
+12627450000000,Cutten Elementary,2025-26,575,575,0,district record
+12755150000000,Eureka City Unified,2025-26,3502,3372,130,district record
+12753740000000,Ferndale Unified,2025-26,496,496,0,district record
+12627940000000,Fieldbrook Elementary,2025-26,73,73,0,district record
+12768020000000,Fortuna Elementary,2025-26,1224,989,235,district record
+12628100000000,Fortuna Union High,2025-26,1057,1057,0,district record
+12628280000000,Freshwater Elementary,2025-26,335,287,48,district record
+12628360000000,Garfield Elementary,2025-26,85,85,0,district record
+12628850000000,Hydesville Elementary,2025-26,227,227,0,district record
+12628930000000,Jacoby Creek Elementary,2025-26,458,458,0,district record
+12629010000000,Klamath-Trinity Joint Unified,2025-26,937,937,0,district record
+12629190000000,Kneeland Elementary,2025-26,25,25,0,district record
+12629270000000,Loleta Union Elementary,2025-26,65,65,0,district record
+12629350000000,Maple Creek Elementary,2025-26,10,10,0,district record
+12753820000000,Mattole Unified,2025-26,39,39,0,district record
+12629500000000,Mckinleyville Union Elementary,2025-26,838,838,0,district record
+12626870000000,Northern Humboldt Union High,2025-26,1889,1590,299,district record
+12629680000000,Orick Elementary,2025-26,8,8,0,district record
+12629760000000,Pacific Union Elementary,2025-26,583,535,48,district record
+12629840000000,Peninsula Union Elementary,2025-26,75,75,0,district record
+12630080000000,Rio Dell Elementary,2025-26,321,321,0,district record
+12630240000000,Scotia Union Elementary,2025-26,190,190,0,district record
+12630320000000,South Bay Union Elementary,2025-26,885,320,565,district record
+12630400000000,Southern Humboldt Joint Unified,2025-26,623,623,0,district record
+12630570000000,Trinidad Union Elementary,2025-26,161,161,0,district record
+13630730000000,Brawley Elementary,2025-26,3748,3748,0,district record
+13630810000000,Brawley Union High,2025-26,2052,2052,0,district record
+13630990000000,Calexico Unified,2025-26,7792,7792,0,district record
+13631070000000,Calipatria Unified,2025-26,1074,1074,0,district record
+13631150000000,Central Union High,2025-26,4067,4067,0,district record
+13631230000000,El Centro Elementary,2025-26,5251,4877,374,district record
+13631310000000,Heber Elementary,2025-26,1117,1117,0,district record
+13631490000000,Holtville Unified,2025-26,1563,1563,0,district record
+13631640000000,Imperial Unified,2025-26,4862,4862,0,district record
+13631720000000,Magnolia Union Elementary,2025-26,132,132,0,district record
+13631800000000,Mccabe Union Elementary,2025-26,1050,1050,0,district record
+13631980000000,Meadows Union Elementary,2025-26,308,308,0,district record
+13632060000000,Mulberry Elementary,2025-26,72,72,0,district record
+13632140000000,San Pasqual Valley Unified,2025-26,543,543,0,district record
+13632220000000,Seeley Union Elementary,2025-26,329,329,0,district record
+13632300000000,Westmorland Union Elementary,2025-26,309,309,0,district record
+14632480000000,Big Pine Unified,2025-26,146,146,0,district record
+14766870000000,Bishop Unified,2025-26,1889,1889,0,district record
+14632710000000,Death Valley Unified,2025-26,29,29,0,district record
+14632890000000,Lone Pine Unified,2025-26,281,281,0,district record
+14632970000000,Owens Valley Unified,2025-26,99,99,0,district record
+14633050000000,Round Valley Joint Elementary,2025-26,72,72,0,district record
+15633130000000,Arvin Union Elementary,2025-26,2665,2665,0,district record
+15633210000000,Bakersfield City Elementary,2025-26,27410,27410,0,district record
+15633390000000,Beardsley Elementary,2025-26,1922,1922,0,district record
+15633540000000,Blake Elementary,2025-26,14,14,0,district record
+15633700000000,Buttonwillow Union Elementary,2025-26,266,266,0,district record
+15633880000000,Caliente Union Elementary,2025-26,47,47,0,district record
+15634120000000,Delano Joint Union High,2025-26,3940,3940,0,district record
+15634200000000,Di Giorgio Elementary,2025-26,212,212,0,district record
+15634380000000,Edison Elementary,2025-26,1090,1090,0,district record
+15751680000000,El Tejon Unified,2025-26,721,721,0,district record
+15634460000000,Elk Hills Elementary,2025-26,149,149,0,district record
+15634610000000,Fairfax Elementary,2025-26,2737,2737,0,district record
+15634790000000,Fruitvale Elementary,2025-26,2952,2952,0,district record
+15634870000000,General Shafter Elementary,2025-26,170,170,0,district record
+15635030000000,Greenfield Union,2025-26,8579,8579,0,district record
+15635290000000,Kern High,2025-26,43356,42873,483,district record
+15635450000000,Kernville Union Elementary,2025-26,780,780,0,district record
+15635520000000,Lakeside Union Elementary,2025-26,1729,1729,0,district record
+15635600000000,Lamont Elementary,2025-26,2442,2442,0,district record
+15635860000000,Linns Valley-Poso Flat Union,2025-26,28,28,0,district record
+15636100000000,Maple Elementary,2025-26,283,283,0,district record
+15636280000000,Maricopa Unified,2025-26,16739,301,16438,district record
+15739080000000,Mcfarland Unified,2025-26,3254,3254,0,district record
+15636510000000,Mckittrick Elementary,2025-26,69,69,0,district record
+15636690000000,Midway Elementary,2025-26,63,63,0,district record
+15636770000000,Mojave Unified,2025-26,2798,2798,0,district record
+15636850000000,Muroc Joint Unified,2025-26,1795,1795,0,district record
+15636930000000,Norris Elementary,2025-26,4296,4296,0,district record
+15633620000000,Panama-Buena Vista Union Elementary,2025-26,19351,19351,0,district record
+15637190000000,Pond Union Elementary,2025-26,177,177,0,district record
+15635780000000,Richland Union Elementary,2025-26,2402,2402,0,district record
+15735440000000,Rio Bravo-Greeley Union Elementary,2025-26,1020,1020,0,district record
+15637500000000,Rosedale Union Elementary,2025-26,6051,6051,0,district record
+15637680000000,Semitropic Elementary,2025-26,141,141,0,district record
+15737420000000,Sierra Sands Unified,2025-26,5203,4962,241,district record
+15637840000000,South Fork Union Elementary,2025-26,373,373,0,district record
+15637760000000,Southern Kern Unified,2025-26,3608,3608,0,district record
+15637920000000,Standard Elementary,2025-26,3153,3153,0,district record
+15638000000000,Taft City Elementary,2025-26,2373,2373,0,district record
+15638180000000,Taft Union High,2025-26,1173,1173,0,district record
+15638260000000,Tehachapi Unified,2025-26,4130,4130,0,district record
+15638340000000,Vineland Elementary,2025-26,653,653,0,district record
+15638420000000,Wasco Union Elementary,2025-26,3433,3433,0,district record
+15638590000000,Wasco Union High,2025-26,1764,1764,0,district record
+16638750000000,Armona Union Elementary,2025-26,2050,1055,995,district record
+16638830000000,Central Union Elementary,2025-26,1500,1500,0,district record
+16638910000000,Corcoran Joint Unified,2025-26,3156,3156,0,district record
+16639170000000,Hanford Elementary,2025-26,5446,5446,0,district record
+16639250000000,Hanford Joint Union High,2025-26,4254,4082,172,district record
+16639330000000,Island Union Elementary,2025-26,391,0,391,district record
+16639410000000,Kings River-Hardwick Union Elementary,2025-26,867,0,867,district record
+16639580000000,Kit Carson Union Elementary,2025-26,1284,344,940,district record
+16639660000000,Lakeside Union Elementary,2025-26,232,232,0,district record
+16639740000000,Lemoore Union Elementary,2025-26,3150,2995,155,district record
+16639820000000,Lemoore Union High,2025-26,2333,1931,402,district record
+16639900000000,Pioneer Union Elementary,2025-26,1669,0,1669,district record
+16739320000000,Reef-Sunset Unified,2025-26,2598,2598,0,district record
+17640140000000,Kelseyville Unified,2025-26,1892,1807,85,district record
+17640220000000,Konocti Unified,2025-26,4008,4008,0,district record
+17640300000000,Lakeport Unified,2025-26,1333,1333,0,district record
+17640480000000,Lucerne Elementary,2025-26,300,300,0,district record
+17640550000000,Middletown Unified,2025-26,1723,1442,281,district record
+17769760000000,Upper Lake Unified,2025-26,923,923,0,district record
+18640890000000,Big Valley Joint Unified,2025-26,119,119,0,district record
+18750360000000,Fort Sage Unified,2025-26,488,116,372,district record
+18641050000000,Janesville Union Elementary,2025-26,302,302,0,district record
+18641130000000,Johnstonville Elementary,2025-26,213,213,0,district record
+18641390000000,Lassen Union High,2025-26,815,815,0,district record
+18641620000000,Ravendale-Termo Elementary,2025-26,2,2,0,district record
+18641700000000,Richmond Elementary,2025-26,188,188,0,district record
+18641880000000,Shaffer Union Elementary,2025-26,254,254,0,district record
+18641960000000,Susanville Elementary,2025-26,1168,994,174,district record
+18642040000000,Westwood Unified,2025-26,163,163,0,district record
+19642120000000,ABC Unified,2025-26,17300,17300,0,district record
+19753090000000,Acton-Agua Dulce Unified,2025-26,13620,1115,12505,district record
+19757130000000,Alhambra Unified,2025-26,14505,14505,0,district record
+19642460000000,Antelope Valley Union High,2025-26,21578,20272,1306,district record
+19642610000000,Arcadia Unified,2025-26,9095,9095,0,district record
+19642790000000,Azusa Unified,2025-26,5809,5809,0,district record
+19642870000000,Baldwin Park Unified,2025-26,9257,9013,244,district record
+19642950000000,Bassett Unified,2025-26,2691,2691,0,district record
+19643030000000,Bellflower Unified,2025-26,9316,9316,0,district record
+19643110000000,Beverly Hills Unified,2025-26,2984,2984,0,district record
+19643290000000,Bonita Unified,2025-26,9885,9885,0,district record
+19643370000000,Burbank Unified,2025-26,13820,13820,0,district record
+19643450000000,Castaic Union Elementary,2025-26,1882,1882,0,district record
+19643520000000,Centinela Valley Union High,2025-26,6123,5105,1018,district record
+19643780000000,Charter Oak Unified,2025-26,4215,4215,0,district record
+19643940000000,Claremont Unified,2025-26,6011,6011,0,district record
+19734370000000,Compton Unified,2025-26,19325,16280,3045,district record
+19644360000000,Covina-Valley Unified,2025-26,10929,10929,0,district record
+19644440000000,Culver City Unified,2025-26,6568,6568,0,district record
+19644510000000,Downey Unified,2025-26,22661,22661,0,district record
+19644690000000,Duarte Unified,2025-26,7387,2804,4583,district record
+19644850000000,East Whittier City Elementary,2025-26,7379,7379,0,district record
+19644770000000,Eastside Union Elementary,2025-26,3023,3023,0,district record
+19645010000000,El Monte City Elementary,2025-26,6670,6670,0,district record
+19645190000000,El Monte Union High,2025-26,7031,7031,0,district record
+19645270000000,El Rancho Unified,2025-26,6702,6702,0,district record
+19645350000000,El Segundo Unified,2025-26,3376,3376,0,district record
+19645500000000,Garvey Elementary,2025-26,4141,4141,0,district record
+19645680000000,Glendale Unified,2025-26,25281,25281,0,district record
+19645760000000,Glendora Unified,2025-26,6277,6277,0,district record
+19645840000000,Gorman Joint,2025-26,1286,116,1170,district record
+19734450000000,Hacienda La Puente Unified,2025-26,15148,15148,0,district record
+19645920000000,Hawthorne Elementary,2025-26,6722,6149,573,district record
+19646000000000,Hermosa Beach City Elementary,2025-26,1444,1444,0,district record
+19646260000000,Hughes-Elizabeth Lakes Union Elementary,2025-26,187,187,0,district record
+19646340000000,Inglewood Unified,2025-26,7689,5067,2622,district record
+19646420000000,Keppel Union Elementary,2025-26,3109,2551,558,district record
+19646590000000,La Canada Unified,2025-26,4006,4006,0,district record
+19646670000000,Lancaster Elementary,2025-26,14325,13555,770,district record
+19646830000000,Las Virgenes Unified,2025-26,9923,9923,0,district record
+19646910000000,Lawndale Elementary,2025-26,4774,4257,517,district record
+19647090000000,Lennox Elementary,2025-26,5361,3696,1665,district record
+19647170000000,Little Lake City Elementary,2025-26,3354,3354,0,district record
+19647250000000,Long Beach Unified,2025-26,61679,61393,286,district record
+19647330000000,Los Angeles Unified,2025-26,497105,353065,144040,district record
+19647580000000,Los Nietos Elementary,2025-26,1179,1179,0,district record
+19647740000000,Lynwood Unified,2025-26,10373,10373,0,district record
+19753330000000,Manhattan Beach Unified,2025-26,5905,5905,0,district record
+19647900000000,Monrovia Unified,2025-26,4699,4699,0,district record
+19648080000000,Montebello Unified,2025-26,18445,18445,0,district record
+19648160000000,Mountain View Elementary,2025-26,4138,4138,0,district record
+19648320000000,Newhall Elementary,2025-26,5989,5989,0,district record
+19648400000000,Norwalk-La Mirada Unified,2025-26,14032,14032,0,district record
+19648570000000,Palmdale Elementary,2025-26,20875,16586,4289,district record
+19648650000000,Palos Verdes Peninsula Unified,2025-26,10179,10179,0,district record
+19648730000000,Paramount Unified,2025-26,11284,11284,0,district record
+19648810000000,Pasadena Unified,2025-26,14158,13228,930,district record
+19649070000000,Pomona Unified,2025-26,20058,18030,2028,district record
+19753410000000,Redondo Beach Unified,2025-26,9412,9412,0,district record
+19649310000000,Rosemead Elementary,2025-26,2251,2251,0,district record
+19734520000000,Rowland Unified,2025-26,13514,11415,2099,district record
+19752910000000,San Gabriel Unified,2025-26,4554,4333,221,district record
+19649640000000,San Marino Unified,2025-26,3265,3265,0,district record
+19649800000000,Santa Monica-Malibu Unified,2025-26,8526,8526,0,district record
+19649980000000,Saugus Union Elementary,2025-26,9113,9113,0,district record
+19650290000000,South Pasadena Unified,2025-26,4679,4679,0,district record
+19650370000000,South Whittier Elementary,2025-26,2214,2214,0,district record
+19650450000000,Sulphur Springs Union Elementary,2025-26,5170,5170,0,district record
+19650520000000,Temple City Unified,2025-26,5287,5287,0,district record
+19650600000000,Torrance Unified,2025-26,22014,22014,0,district record
+19650780000000,Valle Lindo Elementary,2025-26,850,850,0,district record
+19734600000000,Walnut Valley Unified,2025-26,14302,14302,0,district record
+19650940000000,West Covina Unified,2025-26,15063,7653,7410,district record
+19651020000000,Westside Union Elementary,2025-26,8971,8971,0,district record
+19651100000000,Whittier City Elementary,2025-26,5256,5256,0,district record
+19651280000000,Whittier Union High,2025-26,9562,9562,0,district record
+19651360000000,William S. Hart Union High,2025-26,20995,20124,871,district record
+19651510000000,Wilsona Elementary,2025-26,1232,1232,0,district record
+19768690000000,Wiseburn Unified,2025-26,5153,2576,2577,district record
+20651770000000,Alview-Dairyland Union Elementary,2025-26,414,414,0,district record
+20651850000000,Bass Lake Joint Union Elementary,2025-26,785,770,15,district record
+20756060000000,Chawanakee Unified,2025-26,1399,1062,337,district record
+20651930000000,Chowchilla Elementary,2025-26,2062,2062,0,district record
+20652010000000,Chowchilla Union High,2025-26,1092,1092,0,district record
+20755800000000,Golden Valley Unified,2025-26,3235,3235,0,district record
+20652430000000,Madera Unified,2025-26,20759,19651,1108,district record
+20652760000000,Raymond-Knowles Union Elementary,2025-26,78,78,0,district record
+20764140000000,Yosemite Unified,2025-26,1684,1354,330,district record
+21653000000000,Bolinas-Stinson Union Elementary,2025-26,119,119,0,district record
+21653340000000,Kentfield Elementary,2025-26,998,998,0,district record
+21653420000000,Laguna Joint Elementary,2025-26,7,7,0,district record
+21653590000000,Lagunitas Elementary,2025-26,168,168,0,district record
+21653670000000,Larkspur-Corte Madera,2025-26,1125,1125,0,district record
+21653910000000,Mill Valley Elementary,2025-26,2336,2336,0,district record
+21653180000000,Miller Creek Elementary,2025-26,1738,1738,0,district record
+21654090000000,Nicasio Elementary,2025-26,35,35,0,district record
+21654170000000,Novato Unified,2025-26,7410,7146,264,district record
+21654250000000,Reed Union Elementary,2025-26,1069,1069,0,district record
+21654330000000,Ross Elementary,2025-26,330,330,0,district record
+21750020000000,Ross Valley Elementary,2025-26,1734,1734,0,district record
+21654580000000,San Rafael City Elementary,2025-26,4349,4349,0,district record
+21654660000000,San Rafael City High,2025-26,2593,2593,0,district record
+21654740000000,Sausalito Marin City Elementary,2025-26,262,262,0,district record
+21733610000000,Shoreline Unified,2025-26,418,418,0,district record
+21654820000000,Tamalpais Union High,2025-26,4336,4336,0,district record
+22655320000000,Mariposa County Unified,2025-26,1831,1701,130,district record
+23655400000000,Anderson Valley Unified,2025-26,377,377,0,district record
+23763490000000,Arena Union Elementary/Point Arena Joint Union High ,2025-26,447,390,57,sum of two member districts
+23655650000000,Fort Bragg Unified,2025-26,1679,1601,78,district record
+23739160000000,Laytonville Unified,2025-26,326,326,0,district record
+23752180000000,Leggett Valley Unified,2025-26,110,110,0,district record
+23655730000000,Manchester Union Elementary,2025-26,28,28,0,district record
+23655810000000,Mendocino Unified,2025-26,407,407,0,district record
+23738660000000,Potter Valley Community Unified,2025-26,260,260,0,district record
+23656070000000,Round Valley Unified,2025-26,466,404,62,district record
+23656150000000,Ukiah Unified,2025-26,6502,5792,710,district record
+23656230000000,Willits Unified,2025-26,1875,1543,332,district record
+24656310000000,Atwater Elementary,2025-26,4830,4830,0,district record
+24656490000000,Ballico-Cressey Elementary,2025-26,301,43,258,district record
+24753660000000,Delhi Unified,2025-26,2250,2250,0,district record
+24753170000000,Dos Palos Oro Loma Joint Unified,2025-26,2228,2228,0,district record
+24656800000000,El Nido Elementary,2025-26,158,158,0,district record
+24736190000000,Gustine Unified,2025-26,1583,1583,0,district record
+24656980000000,Hilmar Unified,2025-26,2281,2281,0,district record
+24657220000000,Le Grand Union Elementary,2025-26,350,350,0,district record
+24657300000000,Le Grand Union High,2025-26,507,507,0,district record
+24657480000000,Livingston Union Elementary,2025-26,2477,2477,0,district record
+24657550000000,Los Banos Unified,2025-26,10910,10910,0,district record
+24657630000000,McSwain Union Elementary,2025-26,910,910,0,district record
+24657710000000,Merced City Elementary,2025-26,10891,10891,0,district record
+24737260000000,Merced River Union Elementary,2025-26,320,320,0,district record
+24657890000000,Merced Union High,2025-26,11114,11114,0,district record
+24658130000000,Plainsburg Union Elementary,2025-26,114,114,0,district record
+24658210000000,Planada Elementary,2025-26,877,877,0,district record
+24658390000000,Snelling-Merced Falls Union Elementary,2025-26,62,62,0,district record
+24658620000000,Weaver Union Elementary,2025-26,3034,3034,0,district record
+24658700000000,Winton Elementary,2025-26,1791,1791,0,district record
+25735850000000,Modoc Joint Unified,2025-26,767,767,0,district record
+25658960000000,Surprise Valley Joint Unified,2025-26,93,93,0,district record
+25735930000000,Tulelake Basin Joint Unified,2025-26,444,444,0,district record
+26736680000000,Eastern Sierra Unified,2025-26,341,341,0,district record
+26736920000000,Mammoth Unified,2025-26,1079,1079,0,district record
+27659610000000,Alisal Union Elementary,2025-26,7108,7108,0,district record
+27751500000000,Big Sur Unified,2025-26,115,5,110,district record
+27659790000000,Bradley Union Elementary,2025-26,45,45,0,district record
+27659870000000,Carmel Unified,2025-26,2094,2094,0,district record
+27659950000000,Chualar Union Elementary,2025-26,241,241,0,district record
+27754730000000,Gonzales Unified,2025-26,1889,1889,0,district record
+27660270000000,Graves Elementary,2025-26,28,28,0,district record
+27660350000000,Greenfield Union Elementary,2025-26,3299,3299,0,district record
+27660500000000,King City Union Elementary,2025-26,2481,2481,0,district record
+27660760000000,Lagunita Elementary,2025-26,61,61,0,district record
+27660840000000,Mission Union Elementary,2025-26,131,131,0,district record
+27660920000000,Monterey Peninsula Unified,2025-26,9861,9261,600,district record
+27738250000000,North Monterey County Unified,2025-26,4195,4195,0,district record
+27661340000000,Pacific Grove Unified,2025-26,1707,1707,0,district record
+27661420000000,Salinas City Elementary,2025-26,8115,8115,0,district record
+27661590000000,Salinas Union High,2025-26,15345,15345,0,district record
+27661670000000,San Antonio Union Elementary,2025-26,130,130,0,district record
+27661750000000,San Ardo Union Elementary,2025-26,74,74,0,district record
+27661830000000,San Lucas Union Elementary,2025-26,65,65,0,district record
+27661910000000,Santa Rita Union Elementary,2025-26,3019,3019,0,district record
+27754400000000,Soledad Unified,2025-26,4640,4640,0,district record
+27660680000000,South Monterey County Joint Union High,2025-26,2584,2584,0,district record
+27662250000000,Spreckels Union Elementary,2025-26,825,825,0,district record
+27662330000000,Washington Union Elementary,2025-26,740,740,0,district record
+28662410000000,Calistoga Joint Unified,2025-26,748,748,0,district record
+28662580000000,Howell Mountain Elementary,2025-26,77,77,0,district record
+28662660000000,Napa Valley Unified,2025-26,16381,16099,282,district record
+28662820000000,Pope Valley Union Elementary,2025-26,30,30,0,district record
+28662900000000,Saint Helena Unified,2025-26,1152,1152,0,district record
+29663160000000,Chicago Park Elementary,2025-26,176,124,52,district record
+29663240000000,Clear Creek Elementary,2025-26,146,146,0,district record
+29663320000000,Grass Valley Elementary,2025-26,1582,1026,556,district record
+29663400000000,Nevada City Elementary,2025-26,685,685,0,district record
+29768770000000,Penn Valley Union Elementary,2025-26,530,493,37,district record
+29663730000000,Pleasant Ridge Union Elementary,2025-26,1510,1225,285,district record
+29664150000000,Twin Ridges Elementary,2025-26,86,86,0,district record
+29664070000000,Union Hill Elementary,2025-26,683,150,533,district record
+30664230000000,Anaheim Elementary,2025-26,13754,13145,609,district record
+30664310000000,Anaheim Union High,2025-26,25177,25177,0,district record
+30664490000000,Brea-Olinda Unified,2025-26,5667,5667,0,district record
+30664560000000,Buena Park Elementary,2025-26,3671,3671,0,district record
+30664640000000,Capistrano Unified,2025-26,46429,39801,6628,district record
+30664720000000,Centralia Elementary,2025-26,4022,4022,0,district record
+30664800000000,Cypress Elementary,2025-26,3167,3167,0,district record
+30664980000000,Fountain Valley Elementary,2025-26,6049,6049,0,district record
+30665060000000,Fullerton Elementary,2025-26,10864,10864,0,district record
+30665140000000,Fullerton Joint Union High,2025-26,12392,12392,0,district record
+30665220000000,Garden Grove Unified,2025-26,35946,35946,0,district record
+30665300000000,Huntington Beach City Elementary,2025-26,4849,4490,359,district record
+30665480000000,Huntington Beach Union High,2025-26,13527,13527,0,district record
+30736500000000,Irvine Unified,2025-26,38407,37755,652,district record
+30665630000000,La Habra City Elementary,2025-26,4132,4132,0,district record
+30665550000000,Laguna Beach Unified,2025-26,2316,2316,0,district record
+30739240000000,Los Alamitos Unified,2025-26,8661,8661,0,district record
+30647660000000,Lowell Joint Elementary,2025-26,2963,2963,0,district record
+30665890000000,Magnolia Elementary,2025-26,4645,4645,0,district record
+30665970000000,Newport-Mesa Unified,2025-26,17408,17408,0,district record
+30666130000000,Ocean View Elementary,2025-26,6522,6522,0,district record
+30666210000000,Orange Unified,2025-26,24622,22388,2234,district record
+30666470000000,Placentia-Yorba Linda Unified,2025-26,22295,21723,572,district record
+30736350000000,Saddleback Valley Unified,2025-26,22180,22180,0,district record
+30666700000000,Santa Ana Unified,2025-26,36134,33382,2752,district record
+30666960000000,Savanna Elementary,2025-26,1622,1622,0,district record
+30736430000000,Tustin Unified,2025-26,21021,21021,0,district record
+30667460000000,Westminster Elementary,2025-26,7648,7648,0,district record
+31667610000000,Ackerman Charter,2025-26,634,0,634,district record
+31667790000000,Alta-Dutch Flat Union Elementary,2025-26,99,99,0,district record
+31667870000000,Auburn Union Elementary,2025-26,1330,1330,0,district record
+31667950000000,Colfax Elementary,2025-26,324,324,0,district record
+31668030000000,Dry Creek Joint Elementary,2025-26,6722,6722,0,district record
+31668290000000,Eureka Union Elementary,2025-26,3531,3531,0,district record
+31668370000000,Foresthill Union Elementary,2025-26,471,471,0,district record
+31668450000000,Loomis Union Elementary,2025-26,2848,2341,507,district record
+31668520000000,Newcastle Elementary,2025-26,2255,187,2068,district record
+31668860000000,Placer Hills Union Elementary,2025-26,773,773,0,district record
+31668940000000,Placer Union High,2025-26,3907,3772,135,district record
+31750850000000,Rocklin Unified,2025-26,13157,11536,1621,district record
+31669100000000,Roseville City Elementary,2025-26,12701,12701,0,district record
+31669280000000,Roseville Joint Union High,2025-26,13156,11310,1846,district record
+31669440000000,Tahoe-Truckee Unified,2025-26,4183,3966,217,district record
+31669510000000,Western Placer Unified,2025-26,11413,8230,3183,district record
+32669690000000,Plumas Unified,2025-26,1902,1551,351,district record
+33669770000000,Alvord Unified,2025-26,16043,16043,0,district record
+33669850000000,Banning Unified,2025-26,4265,4265,0,district record
+33669930000000,Beaumont Unified,2025-26,20725,12678,8047,district record
+33736760000000,Coachella Valley Unified,2025-26,15618,15413,205,district record
+33670330000000,Corona-Norco Unified,2025-26,48485,48485,0,district record
+33670410000000,Desert Center Unified,2025-26,30,30,0,district record
+33670580000000,Desert Sands Unified,2025-26,25248,23263,1985,district record
+33670820000000,Hemet Unified,2025-26,22791,22021,770,district record
+33670900000000,Jurupa Unified,2025-26,17486,17486,0,district record
+33751760000000,Lake Elsinore Unified,2025-26,20821,20299,522,district record
+33671160000000,Menifee Union Elementary,2025-26,14308,12600,1708,district record
+33671240000000,Moreno Valley Unified,2025-26,30413,30413,0,district record
+33752000000000,Murrieta Valley Unified,2025-26,21603,21603,0,district record
+33671570000000,Nuview Union Elementary,2025-26,2244,1579,665,district record
+33671730000000,Palm Springs Unified,2025-26,19621,18765,856,district record
+33671810000000,Palo Verde Unified,2025-26,3969,2560,1409,district record
+33671990000000,Perris Elementary,2025-26,5396,4512,884,district record
+33672070000000,Perris Union High,2025-26,11823,10794,1029,district record
+33672150000000,Riverside Unified,2025-26,38110,37358,752,district record
+33672310000000,Romoland Elementary,2025-26,5105,5105,0,district record
+33672490000000,San Jacinto Unified,2025-26,11876,10158,1718,district record
+33751920000000,Temecula Valley Unified,2025-26,28031,26267,1764,district record
+33752420000000,Val Verde Unified,2025-26,18717,18717,0,district record
+34672800000000,Arcohe Union Elementary,2025-26,586,586,0,district record
+34739730000000,Center Joint Unified,2025-26,4749,4749,0,district record
+34673140000000,Elk Grove Unified,2025-26,65483,64256,1227,district record
+34673220000000,Elverta Joint Elementary,2025-26,224,224,0,district record
+34673300000000,Folsom-Cordova Unified,2025-26,22509,22167,342,district record
+34673480000000,Galt Joint Union Elementary,2025-26,3481,3481,0,district record
+34673550000000,Galt Joint Union High,2025-26,1991,1991,0,district record
+34752830000000,Natomas Unified,2025-26,16664,10865,5799,district record
+34674130000000,River Delta Joint Unified,2025-26,1993,1631,362,district record
+34674210000000,Robla Elementary,2025-26,2741,1938,803,district record
+34674390000000,Sacramento City Unified,2025-26,41868,36136,5732,district record
+34674470000000,San Juan Unified,2025-26,52069,39470,12599,district record
+34765050000000,Twin Rivers Unified,2025-26,31502,22785,8717,district record
+35752590000000,Aromas - San Juan Unified,2025-26,1001,1001,0,district record
+35674540000000,Bitterwater-Tully Elementary,2025-26,33,33,0,district record
+35674620000000,Cienega Union Elementary,2025-26,25,25,0,district record
+35674700000000,Hollister Elementary,2025-26,6561,5997,564,district record
+35674880000000,Jefferson Elementary,2025-26,6,6,0,district record
+35675040000000,North County Joint Union Elementary,2025-26,757,757,0,district record
+35675200000000,Panoche Elementary,2025-26,5,5,0,district record
+35675380000000,San Benito High,2025-26,3405,3405,0,district record
+35675530000000,Southside Elementary,2025-26,247,247,0,district record
+35675610000000,Tres Pinos Union Elementary,2025-26,56,56,0,district record
+35675790000000,Willow Grove Union Elementary,2025-26,19,19,0,district record
+36675870000000,Adelanto Elementary,2025-26,9320,7463,1857,district record
+36675950000000,Alta Loma Elementary,2025-26,5502,5502,0,district record
+36750770000000,Apple Valley Unified,2025-26,15067,13569,1498,district record
+36738580000000,Baker Valley Unified,2025-26,108,108,0,district record
+36676110000000,Barstow Unified,2025-26,6188,6188,0,district record
+36676370000000,Bear Valley Unified,2025-26,2159,2159,0,district record
+36676450000000,Central Elementary,2025-26,4308,4308,0,district record
+36676520000000,Chaffey Joint Union High,2025-26,22072,22072,0,district record
+36676780000000,Chino Valley Unified,2025-26,26562,25609,953,district record
+36676860000000,Colton Joint Unified,2025-26,17830,17830,0,district record
+36676940000000,Cucamonga Elementary,2025-26,2308,2308,0,district record
+36677020000000,Etiwanda Elementary,2025-26,13619,13619,0,district record
+36677100000000,Fontana Unified,2025-26,31958,31599,359,district record
+36677360000000,Helendale Elementary,2025-26,8502,738,7764,district record
+36750440000000,Hesperia Unified,2025-26,24592,23067,1525,district record
+36750510000000,Lucerne Valley Unified,2025-26,14625,1158,13467,district record
+36677770000000,Morongo Unified,2025-26,7305,7305,0,district record
+36677850000000,Mountain View Elementary,2025-26,3465,3465,0,district record
+36677930000000,Mt. Baldy Joint Elementary,2025-26,118,118,0,district record
+36678010000000,Needles Unified,2025-26,919,919,0,district record
+36678190000000,Ontario-Montclair Elementary,2025-26,17135,17135,0,district record
+36678270000000,Oro Grande Elementary,2025-26,6236,107,6129,district record
+36678430000000,Redlands Unified,2025-26,19268,18998,270,district record
+36678500000000,Rialto Unified,2025-26,22621,22621,0,district record
+36678680000000,Rim of The World Unified,2025-26,2893,2893,0,district record
+36678760000000,San Bernardino City Unified,2025-26,48079,43355,4724,district record
+36738900000000,Silver Valley Unified,2025-26,2242,2242,0,district record
+36739570000000,Snowline Joint Unified,2025-26,8088,8088,0,district record
+36678920000000,Trona Joint Unified,2025-26,242,242,0,district record
+36750690000000,Upland Unified,2025-26,9332,9332,0,district record
+36679180000000,Victor Elementary,2025-26,12137,11660,477,district record
+36679340000000,Victor Valley Union High,2025-26,12376,11529,847,district record
+36679590000000,Yucaipa-Calimesa Joint Unified,2025-26,9467,7751,1716,district record
+37679670000000,Alpine Union Elementary,2025-26,1431,1431,0,district record
+37768510000000,Bonsall Unified,2025-26,2189,2135,54,district record
+37679830000000,Borrego Springs Unified,2025-26,3270,341,2929,district record
+37679910000000,Cajon Valley Union Elementary,2025-26,18709,16080,2629,district record
+37680070000000,Cardiff Elementary,2025-26,610,610,0,district record
+37735510000000,Carlsbad Unified,2025-26,10683,10683,0,district record
+37680230000000,Chula Vista Elementary,2025-26,28346,21743,6603,district record
+37680310000000,Coronado Unified,2025-26,2688,2688,0,district record
+37680490000000,Dehesa Elementary,2025-26,15904,580,15324,district record
+37680560000000,Del Mar Union Elementary,2025-26,3331,3331,0,district record
+37680800000000,Encinitas Union Elementary,2025-26,4193,4193,0,district record
+37680980000000,Escondido Union Elementary,2025-26,16376,13433,2943,district record
+37681060000000,Escondido Union High,2025-26,8487,6044,2443,district record
+37681140000000,Fallbrook Union Elementary,2025-26,5056,5056,0,district record
+37681220000000,Fallbrook Union High,2025-26,2013,2013,0,district record
+37681300000000,Grossmont Union High,2025-26,22002,16368,5634,district record
+37681550000000,Jamul-Dulzura Union Elementary,2025-26,808,612,196,district record
+37681630000000,Julian Union Elementary,2025-26,2150,273,1877,district record
+37681710000000,Julian Union High,2025-26,133,133,0,district record
+37681970000000,La Mesa-Spring Valley,2025-26,10633,10459,174,district record
+37681890000000,Lakeside Union Elementary,2025-26,4847,4530,317,district record
+37682050000000,Lemon Grove Elementary,2025-26,3041,3041,0,district record
+37682130000000,Mountain Empire Unified,2025-26,4155,1663,2492,district record
+37682210000000,National Elementary,2025-26,4217,3829,388,district record
+37735690000000,Oceanside Unified,2025-26,17165,14500,2665,district record
+37682960000000,Poway Unified,2025-26,34087,34087,0,district record
+37683040000000,Ramona City Unified,2025-26,4833,4833,0,district record
+37683120000000,Rancho Santa Fe Elementary,2025-26,489,489,0,district record
+37683380000000,San Diego Unified,2025-26,112250,93866,18384,district record
+37683460000000,San Dieguito Union High,2025-26,11864,11864,0,district record
+37737910000000,San Marcos Unified,2025-26,18588,18495,93,district record
+37683530000000,San Pasqual Union Elementary,2025-26,556,556,0,district record
+37683790000000,San Ysidro Elementary,2025-26,4154,4154,0,district record
+37683610000000,Santee Elementary,2025-26,5922,5922,0,district record
+37683870000000,Solana Beach Elementary,2025-26,2568,2568,0,district record
+37683950000000,South Bay Union Elementary,2025-26,5241,3460,1781,district record
+37684030000000,Spencer Valley Elementary,2025-26,4413,44,4369,district record
+37684110000000,Sweetwater Union High,2025-26,34862,33406,1456,district record
+37684370000000,Vallecitos Elementary,2025-26,180,180,0,district record
+37756140000000,Valley Center-Pauma Unified,2025-26,3533,3533,0,district record
+37684520000000,Vista Unified,2025-26,20366,17650,2716,district record
+37754160000000,Warner Unified,2025-26,3768,204,3564,district record
+38684780000000,San Francisco Unified,2025-26,55237,48472,6765,district record
+39773880000000,Banta Unified,2025-26,4084,230,3854,district record
+39685020000000,Escalon Unified,2025-26,3034,2617,417,district record
+39685440000000,Jefferson Elementary,2025-26,3255,3255,0,district record
+39767600000000,Lammersville Joint Unified,2025-26,8086,8086,0,district record
+39685690000000,Lincoln Unified,2025-26,8759,8322,437,district record
+39685770000000,Linden Unified,2025-26,2359,2359,0,district record
+39685850000000,Lodi Unified,2025-26,30040,26645,3395,district record
+39685930000000,Manteca Unified,2025-26,25561,25561,0,district record
+39686190000000,New Hope Elementary,2025-26,159,159,0,district record
+39686270000000,New Jerusalem Elementary,2025-26,7641,20,7621,district record
+39686350000000,Oak View Union Elementary,2025-26,358,358,0,district record
+39686500000000,Ripon Unified,2025-26,4990,3277,1713,district record
+39686760000000,Stockton Unified,2025-26,38043,30644,7399,district record
+39754990000000,Tracy Joint Unified,2025-26,14742,13209,1533,district record
+40687000000000,Atascadero Unified,2025-26,4280,4280,0,district record
+40687260000000,Cayucos Elementary,2025-26,205,205,0,district record
+40754650000000,Coast Unified,2025-26,458,458,0,district record
+40687590000000,Lucia Mar Unified,2025-26,9593,9593,0,district record
+40754570000000,Paso Robles Joint Unified,2025-26,6234,6234,0,district record
+40687910000000,Pleasant Valley Joint Union Elementary,2025-26,63,63,0,district record
+40688090000000,San Luis Coastal Unified,2025-26,7848,7682,166,district record
+40688250000000,San Miguel Joint Union Elementary,2025-26,696,696,0,district record
+40688330000000,Shandon Joint Unified,2025-26,238,238,0,district record
+40688410000000,Templeton Unified,2025-26,2210,2210,0,district record
+41688580000000,Bayshore Elementary,2025-26,314,314,0,district record
+41688660000000,Belmont-Redwood Shores Elementary,2025-26,3881,3881,0,district record
+41688740000000,Brisbane Elementary,2025-26,482,482,0,district record
+41688820000000,Burlingame Elementary,2025-26,3419,3419,0,district record
+41688900000000,Cabrillo Unified,2025-26,2504,2504,0,district record
+41689080000000,Hillsborough City Elementary,2025-26,1198,1198,0,district record
+41689160000000,Jefferson Elementary,2025-26,6020,4765,1255,district record
+41689240000000,Jefferson Union High,2025-26,4102,3647,455,district record
+41689400000000,La Honda-Pescadero Unified,2025-26,264,264,0,district record
+41689570000000,Las Lomitas Elementary,2025-26,1142,1142,0,district record
+41689650000000,Menlo Park City Elementary,2025-26,2622,2622,0,district record
+41689730000000,Millbrae Elementary,2025-26,2161,2161,0,district record
+41689320000000,Pacifica Elementary,2025-26,2531,2531,0,district record
+41689810000000,Portola Valley Elementary,2025-26,513,513,0,district record
+41689990000000,Ravenswood City Elementary,2025-26,2432,1444,988,district record
+41690050000000,Redwood City Elementary,2025-26,7428,6309,1119,district record
+41690130000000,San Bruno Park Elementary,2025-26,1997,1997,0,district record
+41690210000000,San Carlos Elementary,2025-26,3342,2975,367,district record
+41690470000000,San Mateo Union High,2025-26,9302,8739,563,district record
+41690390000000,San Mateo-Foster City Elementary,2025-26,9708,9708,0,district record
+41690620000000,Sequoia Union High,2025-26,9321,8518,803,district record
+41690700000000,South San Francisco Unified,2025-26,7624,7624,0,district record
+41690880000000,Woodside Elementary,2025-26,401,401,0,district record
+42691040000000,Ballard Elementary,2025-26,108,108,0,district record
+42691120000000,Blochman Union Elementary,2025-26,1564,206,1358,district record
+42691380000000,Buellton Union Elementary,2025-26,540,540,0,district record
+42691460000000,Carpinteria Unified,2025-26,1815,1815,0,district record
+42691610000000,Cold Spring Elementary,2025-26,191,191,0,district record
+42691790000000,College Elementary,2025-26,393,181,212,district record
+42750100000000,Cuyama Joint Unified,2025-26,338,162,176,district record
+42691950000000,Goleta Union Elementary,2025-26,3335,3335,0,district record
+42692030000000,Guadalupe Union Elementary,2025-26,1335,1335,0,district record
+42692110000000,Hope Elementary,2025-26,848,848,0,district record
+42692290000000,Lompoc Unified,2025-26,9294,8766,528,district record
+42692450000000,Los Olivos Elementary,2025-26,151,151,0,district record
+42692520000000,Montecito Union Elementary,2025-26,394,394,0,district record
+42692600000000,Orcutt Union Elementary,2025-26,4957,4161,796,district record
+42767860000000,Santa Barbara Unified,2025-26,13065,11714,1351,district record
+42693100000000,Santa Maria Joint Union High,2025-26,8888,8888,0,district record
+42691200000000,Santa Maria-Bonita Elementary,2025-26,17286,17286,0,district record
+42693280000000,Santa Ynez Valley Union High,2025-26,737,737,0,district record
+42693360000000,Solvang Elementary,2025-26,607,607,0,district record
+42693440000000,Vista Del Mar Union Elementary,2025-26,64,64,0,district record
+43693690000000,Alum Rock Union Elementary,2025-26,8119,6758,1361,district record
+43693770000000,Berryessa Union Elementary,2025-26,5698,5698,0,district record
+43693850000000,Cambrian Elementary,2025-26,3116,1057,2059,district record
+43693930000000,Campbell Union Elementary,2025-26,6051,414,5637,district record
+43694010000000,Campbell Union High,2025-26,8392,8392,0,district record
+43694190000000,Cupertino Union Elementary,2025-26,13486,13486,0,district record
+43694270000000,East Side Union High,2025-26,22560,19488,3072,district record
+43694350000000,Evergreen Elementary,2025-26,8344,8344,0,district record
+43694500000000,Franklin-McKinley Elementary,2025-26,7575,5460,2115,district record
+43694680000000,Fremont Union High,2025-26,9289,9289,0,district record
+43694840000000,Gilroy Unified,2025-26,10777,10165,612,district record
+43694920000000,Lakeside Joint Elementary,2025-26,72,72,0,district record
+43695000000000,Loma Prieta Joint Union Elementary,2025-26,412,412,0,district record
+43695180000000,Los Altos Elementary,2025-26,3344,3344,0,district record
+43695260000000,Los Gatos Union Elementary,2025-26,2847,2847,0,district record
+43695340000000,Los Gatos-Saratoga Union High,2025-26,3018,3018,0,district record
+43695420000000,Luther Burbank Elementary,2025-26,415,415,0,district record
+43733870000000,Milpitas Unified,2025-26,10192,10192,0,district record
+43695750000000,Moreland Elementary,2025-26,3738,3738,0,district record
+43695830000000,Morgan Hill Unified,2025-26,8416,7763,653,district record
+43696170000000,Mount Pleasant Elementary,2025-26,1497,1017,480,district record
+43695910000000,Mountain View Whisman Elementary,2025-26,4645,4645,0,district record
+43696090000000,Mountain View-Los Altos Union High,2025-26,4465,4465,0,district record
+43696250000000,Oak Grove Elementary,2025-26,8361,8361,0,district record
+43696330000000,Orchard Elementary,2025-26,719,719,0,district record
+43696410000000,Palo Alto Unified,2025-26,10124,10124,0,district record
+43696660000000,San Jose Unified,2025-26,24311,24081,230,district record
+43696740000000,Santa Clara Unified,2025-26,14200,14200,0,district record
+43696820000000,Saratoga Union Elementary,2025-26,1566,1566,0,district record
+43696900000000,Sunnyvale Elementary,2025-26,5682,5682,0,district record
+43697080000000,Union Elementary,2025-26,5374,5374,0,district record
+44697320000000,Bonny Doon Union Elementary,2025-26,92,92,0,district record
+44697570000000,Happy Valley Elementary,2025-26,111,111,0,district record
+44697650000000,Live Oak Elementary,2025-26,1695,1514,181,district record
+44697730000000,Mountain Elementary,2025-26,173,173,0,district record
+44697810000000,Pacific Elementary,2025-26,163,163,0,district record
+44697990000000,Pajaro Valley Unified,2025-26,16452,14638,1814,district record
+44698070000000,San Lorenzo Valley Unified,2025-26,5865,1863,4002,district record
+44402610000000,Santa Cruz City Elementary/High,2025-26,6193,6079,114,sum of two member districts
+44754320000000,Scotts Valley Unified,2025-26,2626,2091,535,district record
+44698490000000,Soquel Union Elementary,2025-26,1450,1450,0,district record
+45698560000000,Anderson Union High,2025-26,1552,1422,130,district record
+45698720000000,Bella Vista Elementary,2025-26,360,360,0,district record
+45698800000000,Black Butte Union Elementary,2025-26,242,242,0,district record
+45699140000000,Cascade Union Elementary,2025-26,1459,1035,424,district record
+45699220000000,Castle Rock Union Elementary,2025-26,39,39,0,district record
+45699480000000,Columbia Elementary,2025-26,2222,758,1464,district record
+45699550000000,Cottonwood Union Elementary,2025-26,1189,882,307,district record
+45699710000000,Enterprise Elementary,2025-26,3585,3356,229,district record
+45699890000000,Fall River Joint Unified,2025-26,1129,1129,0,district record
+45699970000000,French Gulch-Whiskeytown Elementary,2025-26,20,20,0,district record
+45752670000000,Gateway Unified,2025-26,2294,2134,160,district record
+45700030000000,Grant Elementary,2025-26,610,610,0,district record
+45700110000000,Happy Valley Union Elementary,2025-26,458,458,0,district record
+45700290000000,"Igo, Ono, Platina Union Elementary",2025-26,36,36,0,district record
+45700450000000,Junction Elementary,2025-26,443,443,0,district record
+45700520000000,Millville Elementary,2025-26,207,207,0,district record
+45737000000000,Mountain Union Elementary,2025-26,82,82,0,district record
+45700780000000,North Cow Creek Elementary,2025-26,283,283,0,district record
+45700860000000,Oak Run Elementary,2025-26,15,15,0,district record
+45700940000000,Pacheco Union Elementary,2025-26,694,694,0,district record
+45701100000000,Redding Elementary,2025-26,3070,2732,338,district record
+45701280000000,Shasta Union Elementary,2025-26,123,123,0,district record
+45701360000000,Shasta Union High,2025-26,5585,4301,1284,district record
+45701690000000,Whitmore Union Elementary,2025-26,76,76,0,district record
+46701770000000,Sierra-Plumas Joint Unified,2025-26,405,405,0,district record
+47701850000000,Big Springs Union Elementary,2025-26,144,144,0,district record
+47701930000000,Bogus Elementary,2025-26,16,16,0,district record
+47736840000000,Butte Valley Unified,2025-26,274,274,0,district record
+47702010000000,Butteville Union Elementary,2025-26,182,182,0,district record
+47702430000000,Dunsmuir Elementary,2025-26,48,48,0,district record
+47702500000000,Dunsmuir Joint Union High,2025-26,39,39,0,district record
+47703180000000,Gazelle Union Elementary,2025-26,38,38,0,district record
+47703260000000,Grenada Elementary,2025-26,203,203,0,district record
+47703340000000,Happy Camp Union Elementary,2025-26,69,69,0,district record
+47703590000000,Hornbrook Elementary,2025-26,26,26,0,district record
+47703670000000,Junction Elementary,2025-26,29,29,0,district record
+47703750000000,Klamath River Union Elementary,2025-26,7,7,0,district record
+47703830000000,Little Shasta Elementary,2025-26,22,22,0,district record
+47704090000000,McCloud Union Elementary,2025-26,46,46,0,district record
+47704170000000,Montague Elementary,2025-26,173,173,0,district record
+47704250000000,Mt. Shasta Union Elementary,2025-26,458,458,0,district record
+47764550000000,Scott Valley Unified,2025-26,583,583,0,district record
+47704580000000,Seiad Elementary,2025-26,19,19,0,district record
+47704660000000,Siskiyou Union High,2025-26,489,489,0,district record
+47704900000000,Willow Creek Elementary,2025-26,48,48,0,district record
+47705080000000,Yreka Union Elementary,2025-26,824,824,0,district record
+47705160000000,Yreka Union High,2025-26,629,629,0,district record
+48705240000000,Benicia Unified,2025-26,4405,4405,0,district record
+48705320000000,Dixon Unified,2025-26,3479,3011,468,district record
+48705400000000,Fairfield-Suisun Unified,2025-26,20010,20010,0,district record
+48705650000000,Travis Unified,2025-26,5373,5373,0,district record
+48705730000000,Vacaville Unified,2025-26,13522,12020,1502,district record
+48705810000000,Vallejo City Unified,2025-26,11597,9047,2550,district record
+49705990000000,Alexander Valley Union Elementary,2025-26,116,116,0,district record
+49706150000000,Bellevue Union Elementary,2025-26,1668,1668,0,district record
+49706230000000,Bennett Valley Union Elementary,2025-26,871,166,705,district record
+49706490000000,Cinnabar Elementary,2025-26,169,18,151,district record
+49706560000000,Cloverdale Unified,2025-26,1248,1248,0,district record
+49738820000000,Cotati-Rohnert Park Unified,2025-26,6857,6370,487,district record
+49706720000000,Dunham Elementary,2025-26,178,11,167,district record
+49706800000000,Forestville Union Elementary,2025-26,222,62,160,district record
+49706980000000,Fort Ross Elementary,2025-26,15,15,0,district record
+49707060000000,Geyserville Unified,2025-26,181,181,0,district record
+49707140000000,Gravenstein Union Elementary,2025-26,829,45,784,district record
+49707220000000,Guerneville Elementary,2025-26,405,14,391,district record
+49707300000000,Harmony Union Elementary,2025-26,589,71,518,district record
+49753900000000,Healdsburg Unified,2025-26,1227,1227,0,district record
+49707630000000,Horicon Elementary,2025-26,59,59,0,district record
+49708880000000,Kashia Elementary,2025-26,6,6,0,district record
+49707890000000,Kenwood Elementary,2025-26,129,129,0,district record
+49707970000000,Liberty Elementary,2025-26,2020,66,1954,district record
+49708050000000,Mark West Union Elementary,2025-26,1417,449,968,district record
+49708130000000,Monte Rio Union Elementary,2025-26,58,58,0,district record
+49708210000000,Montgomery Elementary,2025-26,40,40,0,district record
+49708390000000,Oak Grove Union Elementary,2025-26,1213,97,1116,district record
+49708470000000,Old Adobe Union Elementary,2025-26,1903,319,1584,district record
+49402460000000,Petaluma City Elementary/Joint Union High,2025-26,7473,5864,1609,sum of two member districts
+49708700000000,Piner-Olivet Union Elementary,2025-26,1298,309,989,district record
+49708960000000,Rincon Valley Union Elementary,2025-26,3143,1278,1865,district record
+49709040000000,Roseland Elementary,2025-26,2826,1645,1181,district record
+49402530000000,Santa Rosa City Schools,2025-26,14089,12157,1932,sum of two member districts
+49709380000000,Sebastopol Union Elementary,2025-26,782,500,282,district record
+49709530000000,Sonoma Valley Unified,2025-26,3425,2946,479,district record
+49709610000000,Twin Hills Union Elementary,2025-26,1029,290,739,district record
+49709790000000,Two Rock Union Elementary,2025-26,149,149,0,district record
+49709950000000,Waugh Elementary,2025-26,788,788,0,district record
+49710010000000,West Side Union Elementary,2025-26,128,128,0,district record
+49706070000000,West Sonoma County Union High,2025-26,1554,1554,0,district record
+49710190000000,Wilmar Union Elementary,2025-26,266,266,0,district record
+49753580000000,Windsor Unified,2025-26,4985,3760,1225,district record
+49710350000000,Wright Elementary,2025-26,1107,1107,0,district record
+50710430000000,Ceres Unified,2025-26,13761,12854,907,district record
+50710500000000,Chatom Union Elementary,2025-26,590,590,0,district record
+50710680000000,Denair Unified,2025-26,1290,596,694,district record
+50710760000000,Empire Union Elementary,2025-26,2794,2794,0,district record
+50710840000000,Gratton Elementary,2025-26,140,28,112,district record
+50710920000000,Hart-Ransom Union Elementary,2025-26,1250,682,568,district record
+50711000000000,Hickman Community Charter,2025-26,1134,0,1134,district record
+50755490000000,Hughson Unified,2025-26,2326,2326,0,district record
+50711340000000,Keyes Union Elementary,2025-26,1060,717,343,district record
+50711420000000,Knights Ferry Elementary,2025-26,129,129,0,district record
+50407170000000,Modesto City Schools,2025-26,31322,29493,1829,sum of two member districts
+50736010000000,Newman-Crows Landing Unified,2025-26,2998,2998,0,district record
+50755640000000,Oakdale Joint Unified,2025-26,5061,4999,62,district record
+50712090000000,Paradise Elementary,2025-26,188,61,127,district record
+50712170000000,Patterson Joint Unified,2025-26,6165,6165,0,district record
+50755560000000,Riverbank Unified,2025-26,3012,2421,591,district record
+50712330000000,Roberts Ferry Union Elementary,2025-26,207,38,169,district record
+50712660000000,Salida Union Elementary,2025-26,3004,2088,916,district record
+50712740000000,Shiloh Elementary,2025-26,184,22,162,district record
+50712820000000,Stanislaus Union Elementary,2025-26,3331,3331,0,district record
+50712900000000,Sylvan Union Elementary,2025-26,7750,7750,0,district record
+50757390000000,Turlock Unified,2025-26,13769,13493,276,district record
+50713240000000,Valley Home Joint Elementary,2025-26,188,188,0,district record
+50755720000000,Waterford Unified,2025-26,2398,1701,697,district record
+51713570000000,Brittan Elementary,2025-26,522,522,0,district record
+51713650000000,Browns Elementary,2025-26,140,140,0,district record
+51713730000000,East Nicolaus Joint Union High,2025-26,307,307,0,district record
+51713810000000,Franklin Elementary,2025-26,520,520,0,district record
+51713990000000,Live Oak Unified,2025-26,2084,2084,0,district record
+51714070000000,Marcum-Illinois Union Elementary,2025-26,3098,193,2905,district record
+51714150000000,Meridian Elementary,2025-26,1878,72,1806,district record
+51714230000000,Nuestro Elementary,2025-26,951,147,804,district record
+51714310000000,Pleasant Grove Joint Union Elementary,2025-26,155,155,0,district record
+51714490000000,Sutter Union High,2025-26,752,752,0,district record
+51714560000000,Winship-Robbins Elementary,2025-26,3096,111,2985,district record
+51714640000000,Yuba City Unified,2025-26,12127,11365,762,district record
+52714720000000,Antelope Elementary,2025-26,772,676,96,district record
+52714980000000,Corning Union Elementary,2025-26,1918,1918,0,district record
+52715060000000,Corning Union High,2025-26,1019,1019,0,district record
+52715220000000,Evergreen Union Elementary,2025-26,1212,1033,179,district record
+52715300000000,Flournoy Union Elementary,2025-26,30,30,0,district record
+52715480000000,Gerber Union Elementary,2025-26,387,387,0,district record
+52715550000000,Kirkwood Elementary,2025-26,115,115,0,district record
+52715630000000,Lassen View Union Elementary,2025-26,366,366,0,district record
+52715710000000,Los Molinos Unified,2025-26,560,560,0,district record
+52716390000000,Red Bluff Joint Union High,2025-26,1671,1671,0,district record
+52716210000000,Red Bluff Union Elementary,2025-26,1742,1742,0,district record
+52716470000000,Reeds Creek Elementary,2025-26,188,188,0,district record
+52716540000000,Richfield Elementary,2025-26,272,272,0,district record
+53716620000000,Burnt Ranch Elementary,2025-26,84,84,0,district record
+53716700000000,Coffee Creek Elementary,2025-26,4,4,0,district record
+53716960000000,Douglas City Elementary,2025-26,151,151,0,district record
+53717380000000,Junction City Elementary,2025-26,60,60,0,district record
+53717460000000,Lewiston Elementary,2025-26,73,73,0,district record
+53750280000000,Mountain Valley Unified,2025-26,332,332,0,district record
+53738330000000,Southern Trinity Joint Unified,2025-26,77,77,0,district record
+53765130000000,Trinity Alps Unified,2025-26,616,616,0,district record
+53717610000000,Trinity Center Elementary,2025-26,13,13,0,district record
+54717950000000,Allensworth Elementary,2025-26,109,109,0,district record
+54718030000000,Alpaugh Unified,2025-26,1330,366,964,district record
+54718110000000,Alta Vista Elementary,2025-26,1871,511,1360,district record
+54718290000000,Buena Vista Elementary,2025-26,188,188,0,district record
+54718370000000,Burton Elementary,2025-26,4829,2335,2494,district record
+54718520000000,Columbine Elementary,2025-26,185,185,0,district record
+54718600000000,Cutler-Orosi Joint Unified,2025-26,3791,3791,0,district record
+54755310000000,Dinuba Unified,2025-26,6175,6175,0,district record
+54718940000000,Ducor Union Elementary,2025-26,134,134,0,district record
+54719020000000,Earlimart Elementary,2025-26,1330,1330,0,district record
+54768360000000,Exeter Unified,2025-26,2658,2658,0,district record
+54753250000000,Farmersville Unified,2025-26,2246,2246,0,district record
+54719440000000,Hope Elementary,2025-26,231,231,0,district record
+54719510000000,Hot Springs Elementary,2025-26,13,13,0,district record
+54719690000000,Kings River Union Elementary,2025-26,392,392,0,district record
+54719850000000,Liberty Elementary,2025-26,888,888,0,district record
+54719930000000,Lindsay Unified,2025-26,3860,3852,8,district record
+54720090000000,Monson-Sultana Joint Union Elementary,2025-26,442,442,0,district record
+54720170000000,Oak Valley Union Elementary,2025-26,563,563,0,district record
+54720250000000,Outside Creek Elementary,2025-26,127,127,0,district record
+54720330000000,Palo Verde Union Elementary,2025-26,485,485,0,district record
+54720410000000,Pixley Union Elementary,2025-26,806,806,0,district record
+54720580000000,Pleasant View Elementary,2025-26,439,439,0,district record
+54755230000000,Porterville Unified,2025-26,13470,12322,1148,district record
+54720820000000,Richgrove Elementary,2025-26,494,494,0,district record
+54720900000000,Rockford Elementary,2025-26,319,319,0,district record
+54721080000000,Saucelito Elementary,2025-26,80,80,0,district record
+54721160000000,Sequoia Union Elementary,2025-26,359,39,320,district record
+54721320000000,Springville Union Elementary,2025-26,321,321,0,district record
+54721400000000,Stone Corral Elementary,2025-26,937,94,843,district record
+54721570000000,Strathmore Union Elementary,2025-26,682,682,0,district record
+54721730000000,Sundale Union Elementary,2025-26,849,849,0,district record
+54721810000000,Sunnyside Union Elementary,2025-26,296,296,0,district record
+54721990000000,Terra Bella Union Elementary,2025-26,706,706,0,district record
+54722070000000,Three Rivers Union Elementary,2025-26,101,101,0,district record
+54722150000000,Tipton Elementary,2025-26,460,460,0,district record
+54722230000000,Traver Joint Elementary,2025-26,225,225,0,district record
+54722310000000,Tulare City Elementary,2025-26,9221,9221,0,district record
+54722490000000,Tulare Joint Union High,2025-26,5652,5340,312,district record
+54722560000000,Visalia Unified,2025-26,28448,27475,973,district record
+54722640000000,Waukena Joint Union Elementary,2025-26,235,235,0,district record
+54767940000000,Woodlake Unified,2025-26,2105,2105,0,district record
+54722980000000,Woodville Union Elementary,2025-26,382,382,0,district record
+55723060000000,Belleview Elementary,2025-26,160,160,0,district record
+55751840000000,Big Oak Flat-Groveland Unified,2025-26,260,260,0,district record
+55723480000000,Columbia Union Elementary,2025-26,446,446,0,district record
+55723550000000,Curtis Creek Elementary,2025-26,444,444,0,district record
+55723630000000,Jamestown Elementary,2025-26,445,445,0,district record
+55723710000000,Sonora Elementary,2025-26,599,599,0,district record
+55723890000000,Sonora Union High,2025-26,953,953,0,district record
+55723970000000,Soulsbyville Elementary,2025-26,490,490,0,district record
+55724050000000,Summerville Elementary,2025-26,489,489,0,district record
+55724130000000,Summerville Union High,2025-26,1117,585,532,district record
+55724210000000,Twain Harte Elementary,2025-26,239,239,0,district record
+56724470000000,Briggs Elementary,2025-26,451,451,0,district record
+56737590000000,Conejo Valley Unified,2025-26,15442,15442,0,district record
+56724540000000,Fillmore Unified,2025-26,3663,3663,0,district record
+56724620000000,Hueneme Elementary,2025-26,6422,6422,0,district record
+56724700000000,Mesa Union Elementary,2025-26,1293,612,681,district record
+56739400000000,Moorpark Unified,2025-26,5506,5443,63,district record
+56725040000000,Mupu Elementary,2025-26,175,175,0,district record
+56738740000000,Oak Park Unified,2025-26,4434,4434,0,district record
+56725120000000,Ocean View Elementary,2025-26,1955,1955,0,district record
+56725200000000,Ojai Unified,2025-26,2136,2029,107,district record
+56725380000000,Oxnard Elementary,2025-26,12481,12481,0,district record
+56725460000000,Oxnard Union High,2025-26,16604,15747,857,district record
+56725530000000,Pleasant Valley,2025-26,7703,5889,1814,district record
+56725610000000,Rio Elementary,2025-26,5208,5208,0,district record
+56725790000000,Santa Clara Elementary,2025-26,56,56,0,district record
+56768280000000,Santa Paula Unified,2025-26,4422,4422,0,district record
+56726030000000,Simi Valley Unified,2025-26,15081,15081,0,district record
+56726110000000,Somis Union Elementary,2025-26,267,267,0,district record
+56726520000000,Ventura Unified,2025-26,14035,14035,0,district record
+57726780000000,Davis Joint Unified,2025-26,8243,7682,561,district record
+57726860000000,Esparto Unified,2025-26,979,979,0,district record
+57726940000000,Washington Unified,2025-26,8223,7151,1072,district record
+57727020000000,Winters Joint Unified,2025-26,2091,1668,423,district record
+57727100000000,Woodland Joint Unified,2025-26,9299,9083,216,district record
+58727280000000,Camptonville Elementary,2025-26,651,45,606,district record
+58727360000000,Marysville Joint Unified,2025-26,10452,9873,579,district record
+58727440000000,Plumas Lake Elementary,2025-26,1772,1772,0,district record
+58727510000000,Wheatland Elementary,2025-26,1361,1298,63,district record
+58727690000000,Wheatland Union High,2025-26,1237,1237,0,district record

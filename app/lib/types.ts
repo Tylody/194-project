@@ -10,6 +10,8 @@ export interface FundingPoint {
   lng: number;
   /** Budgeted revenue or estimated annual utility costs in US dollars. */
   funding: number;
+  /** Districts only: TK-12 Census Day enrollment, including charters reported under the district. */
+  students?: number;
   /** Period the figure covers, e.g. "2025-26 adopted budget". */
   period: string;
   source: string;
