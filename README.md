@@ -65,8 +65,7 @@ Last updated: December 4, 2026.
 Our team does not plan to regularly maintain this project after Fall 2026, though
 corrections or occasional changes may be made.
 
-Questions or issues? Email [tlh005@ucsd.edu](mailto:tlh005@ucsd.edu) or use the
-[contact form](https://forms.gle/NnkcexmbcwHYNcm39).
+Questions or issues? Email [tlh005@ucsd.edu](mailto:tlh005@ucsd.edu).
 
 ## Disclaimer
 
