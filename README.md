@@ -1,7 +1,7 @@
 # California Funding Map
 
 Compare estimated electricity and water costs for California data centers with
-budgeted revenue for nearby public school districts.
+budgeted revenue for nearby public school districts. This is the first project that does a district-by-district and data center-by-data center breakdown, and compares the two figures.
 
 You can view the project live at https://194-project.vercel.app/
 
