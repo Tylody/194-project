@@ -67,7 +67,7 @@ Last updated: December 4, 2026.
 Our team does not plan to regularly maintain this project after Fall 2026, though
 corrections or occasional changes may be made.
 
-Questions or issues? Email [tlh005@ucsd.edu](mailto:tlh005@ucsd.edu).
+Questions or issues? Email Tyler Hoang at [tlh005@ucsd.edu](mailto:tlh005@ucsd.edu).
 
 ## Disclaimer
 
