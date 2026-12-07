@@ -5,6 +5,8 @@ budgeted revenue for nearby public school districts.
 
 You can view the project live at https://194-project.vercel.app/
 
+Presentation: https://youtu.be/c-Kc4dFJuRg (Transcript: https://drive.google.com/file/d/1Rfo_0JydjQF2jY7BlNGbOYdAMNba0dHT/view?usp=drive_link )
+
 ## How to read the map
 
 Pick a marker or search by name to see its figures, the closest location it’s
