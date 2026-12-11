@@ -41,7 +41,8 @@ export default function AboutBox() {
           <Link href="https://www.cde.ca.gov/ds/si/ds/pubschls.asp" target="_blank" rel="noopener noreferrer" inline>CDE public school directory</Link>.
         </li>
         <li>
-          Data center names, operators and modeled usage: a facility dataset compiled for this project.
+          Data center names and locations:{" "}
+          <Link href="https://www.datacentermap.com/usa/california/" target="_blank" rel="noopener noreferrer" inline>Data Center Map, California</Link>.
         </li>
         <li>
           Data center building sizes where none was reported: IM3 Open Source Data Center Atlas.
@@ -66,10 +67,10 @@ export default function AboutBox() {
           <Link href="https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/needs/2026/2026affordabilityassessment-methodology.pdf" target="_blank" rel="noopener noreferrer" inline>2026 Affordability Assessment methodology</Link>.
         </li>
         <li>
-          Water stress data in the facility dataset (not shown on this site): WRI Aqueduct.
+          Water stress data in the facility dataset: WRI Aqueduct.
         </li>
         <li>
-          Power grid carbon data in the facility dataset (not shown on this site): EPA eGRID.
+          Power grid carbon data in the facility dataset: EPA eGRID.
         </li>
         <li>
           California state outline: US states GeoJSON from{" "}
@@ -80,9 +81,8 @@ export default function AboutBox() {
         </li>
       </ul>
       <p className="!mt-4 !text-sm !font-normal !leading-5 !tracking-[0.16px] text-[var(--cds-text-secondary)]">
-        <b className="!font-semibold">Disclaimer</b>: AI was used to assist in building this site. The
-        purpose of this site is not to protest AI usage, but rather to advocate that AI buildout occurs
-        equitably, and without neglecting the needs of Americans.
+        <b className="!font-semibold">Disclaimer</b>: For transparency, AI was used to assist in building this site.
+        However, this site takes no stance on how school funding or AI buildout should occur.
       </p>
     </Tile>
   );

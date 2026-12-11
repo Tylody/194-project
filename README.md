@@ -50,14 +50,14 @@ paired school district’s funding per student.
 - School district revenue: California Department of Education, [SACS Data Viewer](https://viewer.sacs-cde.org/), 2025–26 adopted budgets.
 - Student counts: California Department of Education, [Census Day Enrollment](https://www.cde.ca.gov/ds/ad/filesenrcensus.asp), 2025–26.
 - School district names, types and office locations: [CDE public school directory](https://www.cde.ca.gov/ds/si/ds/pubschls.asp).
-- Data center names, operators and modeled usage: a facility dataset compiled for this project.
+- Data center names and locations: [Data Center Map, California](https://www.datacentermap.com/usa/california/).
 - Data center building sizes where none was reported: IM3 Open Source Data Center Atlas.
 - Data center coordinates: U.S. Census geocoder, with Nominatim as a fallback.
 - Electricity prices: [U.S. Energy Information Administration](https://www.eia.gov/electricity/data.php), California industrial average for 2023.
 - County water rates: California State Water Resources Control Board, [2026 Affordability Assessment](https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/needs.html) workbook (December 31, 2025 snapshot). Each rate is the county median monthly drinking water charge across community water systems, divided by the state's standard 6 hundred cubic feet (about 16,990 liters).
 - Water bill standard volume: California State Water Resources Control Board, [2026 Affordability Assessment methodology](https://www.waterboards.ca.gov/drinking_water/certlic/drinkingwater/documents/needs/2026/2026affordabilityassessment-methodology.pdf).
-- Water stress data in the facility dataset (not shown on this site): WRI Aqueduct.
-- Power grid carbon data in the facility dataset (not shown on this site): EPA eGRID.
+- Water stress data in the facility dataset: WRI Aqueduct.
+- Power grid carbon data in the facility dataset: EPA eGRID.
 - California state outline: US states GeoJSON from [Leaflet's choropleth tutorial](https://leafletjs.com/examples/choropleth/), state shapes shared by Mike Bostock.
 
 ## Maintenance Note
@@ -71,22 +71,39 @@ Questions or issues? Email Tyler Hoang at [tlh005@ucsd.edu](mailto:tlh005@ucsd.e
 
 ## Disclaimer
 
-AI was used to assist in building this site. The purpose of this site is not to
-protest AI usage, but rather to advocate that AI buildout occurs equitably, and
-without neglecting the needs of Americans.
+For transparency, AI was used to assist in building this site. However, this
+site takes no stance on how school funding or AI buildout should occur.
 
 Developed for CSE 194 @ UCSD.
 
 ## Local Setup
 
-Clone the repo locally. Ensure that Node and NPM are installed.
+Ensure Git is installed:
 
-Install packages:
+[Git](https://git-scm.com/install/)
+
+Then, install NPM and NodeJS:
+
+[NPM & NodeJS](https://nodejs.org/en/download)
+
+Clone the repo locally. If you're on Windows, you can use a Powershell terminal, and if you're on MacOS or Linux, use the Terminal.
+
+```bash
+git clone git@github.com:Tylody/194-project.git
+```
+
+Then, in that same Terminal, run this command to open the project folder:
+
+```bash
+cd 194-project
+```
+
+Run this command to install node packages:
 ```bash
 npm i
 ```
 
-Start the development server:
+Then start the development server:
 
 ```bash
 npm run dev
